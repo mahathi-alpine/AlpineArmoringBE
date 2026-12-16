@@ -5343,6 +5343,15 @@ export interface ApiInventoryInventory extends Schema.CollectionType {
         };
       }> &
       Attribute.DefaultTo<false>;
+    condition: Attribute.String &
+      Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+        translate: {
+          translate: 'translate';
+        };
+      }>;
     createdAt: Attribute.DateTime;
     updatedAt: Attribute.DateTime;
     publishedAt: Attribute.DateTime;

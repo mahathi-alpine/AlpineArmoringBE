@@ -624,6 +624,17 @@
       },
       "type": "boolean",
       "default": false
+    },
+    "condition": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        },
+        "translate": {
+          "translate": "translate"
+        }
+      },
+      "type": "string"
     }
   }
 }
