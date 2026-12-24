@@ -86,10 +86,6 @@ const URL_MAPPINGS = {
     '/media/videos': '/es/medios/videos',
     '/media/trade-shows': '/es/medios/ferias-comerciales',
 
-    // Authors
-    '/author/laila-asbergs': '/es/autora/laila-asbergs',
-    '/author/dan-diana': '/es/autora/dan-diana',
-
     // Vehicles We Armor – Listing + Make Filters
     '/vehicles-we-armor': '/es/vehiculos-que-blindamos',
     '/vehicles-we-armor?make=audi': '/es/vehiculos-que-blindamos?make=audi',
@@ -139,105 +135,6 @@ const URL_MAPPINGS = {
     '/vehicles-we-armor/type/armored-rental': '/es/vehiculos-que-blindamos/tipo/alquiler-blindados',
     '/vehicles-we-armor/type/armored-vans-and-buses': '/es/vehiculos-que-blindamos/tipo/furgonetas-y-autobuses-blindados',
 
-    // Vehicles We Armor – Individual Vehicles
-    '/vehicles-we-armor/armored-audi-a8': '/es/vehiculos-que-blindamos/blindado-audi-a8',
-    '/vehicles-we-armor/armored-audi-q7': '/es/vehiculos-que-blindamos/blindado-audi-q7',
-    '/vehicles-we-armor/armored-audi-q8': '/es/vehiculos-que-blindamos/blindado-audi-q8',
-    '/vehicles-we-armor/armored-audi-s8': '/es/vehiculos-que-blindamos/blindado-audi-s8',
-    '/vehicles-we-armor/armored-bentley-bentayga': '/es/vehiculos-que-blindamos/blindado-bentley-bentayga',
-    '/vehicles-we-armor/armored-bentley-flying-spur': '/es/vehiculos-que-blindamos/espuela-volante-bentley-blindada',
-    '/vehicles-we-armor/armored-bmw-7-series': '/es/vehiculos-que-blindamos/blindado-bmw-serie-7',
-    '/vehicles-we-armor/armored-bmw-i7': '/es/vehiculos-que-blindamos/blindado-bmw-i7',
-    '/vehicles-we-armor/armored-bmw-x5': '/es/vehiculos-que-blindamos/blindado-bmw-x5',
-    '/vehicles-we-armor/armored-bmw-x7': '/es/vehiculos-que-blindamos/blindado-bmw-x7',
-    '/vehicles-we-armor/armored-bmw-xm': '/es/vehiculos-que-blindamos/blindado-bmw-xm',
-    '/vehicles-we-armor/armored-bulldog-swat-truck': '/es/vehiculos-que-blindamos/blindado-bulldog-swat-truck',
-    '/vehicles-we-armor/armored-cadillac-escalade': '/es/vehiculos-que-blindamos/blindado-cadillac-escalade',
-    '/vehicles-we-armor/armored-cadillac-escalade-esv': '/es/vehiculos-que-blindamos/blindado-cadillac-escalade-esv',
-    '/vehicles-we-armor/armored-cadillac-escalade-iq': '/es/vehiculos-que-blindamos/blindado-cadillac-escalade-iq',
-    '/vehicles-we-armor/armored-cadillac-escalade-v': '/es/vehiculos-que-blindamos/blindado-cadillac-escalade-v',
-    '/vehicles-we-armor/armored-chevrolet-silverado-1500': '/es/vehiculos-que-blindamos/blindado-chevrolet-silverado-1500',
-    '/vehicles-we-armor/armored-chevrolet-silverado-3500': '/es/vehiculos-que-blindamos/blindado-chevrolet-silverado-3500',
-    '/vehicles-we-armor/armored-chevrolet-suburban': '/es/vehiculos-que-blindamos/blindado-chevrolet-suburban',
-    '/vehicles-we-armor/armored-chevrolet-tahoe': '/es/vehiculos-que-blindamos/blindado-chevrolet-tahoe',
-    '/vehicles-we-armor/armored-chevy-express-cit-van': '/es/vehiculos-que-blindamos/blindado-chevy-express-cit-van',
-    '/vehicles-we-armor/armored-condor-tactical-suv': '/es/vehiculos-que-blindamos/blindado-condor-tactico-suv',
-    '/vehicles-we-armor/armored-cuda-apc-swat': '/es/vehiculos-que-blindamos/blindado-cuda-apc-swat',
-    '/vehicles-we-armor/armored-cyclone': '/es/vehiculos-que-blindamos/ciclon-blindado',
-    '/vehicles-we-armor/armored-ford-expedition': '/es/vehiculos-que-blindamos/blindado-ford-expedition',
-    '/vehicles-we-armor/armored-ford-explorer': '/es/vehiculos-que-blindamos/explorador-blindado',
-    '/vehicles-we-armor/armored-ford-explorer-interceptor-ppv': '/es/vehiculos-que-blindamos/blindado-ford-explorer-interceptor-ppv',
-    '/vehicles-we-armor/armored-ford-f-150': '/es/vehiculos-que-blindamos/blindado-ford-f-150',
-    '/vehicles-we-armor/armored-ford-f-350': '/es/vehiculos-que-blindamos/blindado-ford-f-350',
-    '/vehicles-we-armor/armored-ford-f-350-cit-truck': '/es/vehiculos-que-blindamos/camion-cit-ford-f-350-blindado',
-    '/vehicles-we-armor/armored-ford-transit-cit': '/es/vehiculos-que-blindamos/blindado-para-transito-cit',
-    '/vehicles-we-armor/armored-genesis-g90': '/es/vehiculos-que-blindamos/blindado-genesis-g90',
-    '/vehicles-we-armor/armored-genesis-gv-80': '/es/vehiculos-que-blindamos/blindado-genesis-gv-80',
-    '/vehicles-we-armor/armored-gmc-savana-cit-van': '/es/vehiculos-que-blindamos/armored-gmc-savana-cit-van',
-    '/vehicles-we-armor/armored-gmc-sierra-1500': '/es/vehiculos-que-blindamos/armored-gmc-sierra-1500',
-    '/vehicles-we-armor/armored-gmc-yukon': '/es/vehiculos-que-blindamos/armored-gmc-yukon',
-    '/vehicles-we-armor/armored-gmc-yukon-xl': '/es/vehiculos-que-blindamos/armored-gmc-yukon-xl',
-    '/vehicles-we-armor/armored-grand-wagoneer': '/es/vehiculos-que-blindamos/armored-grand-wagoneer',
-    '/vehicles-we-armor/armored-honda-odyssey': '/es/vehiculos-que-blindamos/blindado-honda-odyssey',
-    '/vehicles-we-armor/armored-hummer-ev-suv': '/es/vehiculos-que-blindamos/armored-hummer-ev-suv',
-    '/vehicles-we-armor/armored-ineos-grenadier': '/es/vehiculos-que-blindamos/armored-ineos-grenadier',
-    '/vehicles-we-armor/armored-infiniti-qx-80': '/es/vehiculos-que-blindamos/blindado-infiniti-qx-80',
-    '/vehicles-we-armor/armored-international-mv-series-cit-truck': '/es/vehiculos-que-blindamos/blindado-international-mv-series-cit-truck',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee': '/es/vehiculos-que-blindamos/blindado-jeep-grand-cherokee',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee-l': '/es/vehiculos-que-blindamos/armored-jeep-grand-cherokee-l',
-    '/vehicles-we-armor/armored-lamborghini-urus': '/es/vehiculos-que-blindamos/armored-lamborghini-urus',
-    '/vehicles-we-armor/armored-land-rover-defender-110': '/es/vehiculos-que-blindamos/blindado-land-rover-defender-110',
-    '/vehicles-we-armor/armored-lexus-ls500': '/es/vehiculos-que-blindamos/blindado-lexus-ls500',
-    '/vehicles-we-armor/armored-lexus-lx': '/es/vehiculos-que-blindamos/blindado-lexus-lx',
-    '/vehicles-we-armor/armored-lincoln-aviator': '/es/vehiculos-que-blindamos/armored-lincoln-aviator',
-    '/vehicles-we-armor/armored-lincoln-navigator': '/es/vehiculos-que-blindamos/armored-lincoln-navigator',
-    '/vehicles-we-armor/armored-mastiff-50-cal-truck': '/es/vehiculos-que-blindamos/camion-blindado-mastiff-50-cal',
-    '/vehicles-we-armor/armored-mercedes-benz-g-class': '/es/vehiculos-que-blindamos/blindado-mercedes-benz-clase-g',
-    '/vehicles-we-armor/armored-mercedes-benz-g580-ev': '/es/vehiculos-que-blindamos/blindado-mercedes-benz-g580-ev',
-    '/vehicles-we-armor/armored-mercedes-benz-gle': '/es/vehiculos-que-blindamos/armored-mercedes-benz-gle',
-    '/vehicles-we-armor/armored-mercedes-benz-gls': '/es/vehiculos-que-blindamos/blindado-mercedes-benz-gls',
-    '/vehicles-we-armor/armored-mercedes-benz-s580-s-class': '/es/vehiculos-que-blindamos/blindado-mercedes-benz-s580-s-class',
-    '/vehicles-we-armor/armored-mercedes-maybach-gls': '/es/vehiculos-que-blindamos/blindado-mercedes-maybach-gls',
-    '/vehicles-we-armor/armored-mercedes-maybach-s-class': '/es/vehiculos-que-blindamos/blindado-mercedes-maybach-s-class',
-    '/vehicles-we-armor/armored-nissan-patrol': '/es/vehiculos-que-blindamos/blindado-nissan-patrol',
-    '/vehicles-we-armor/armored-omicron-ambulance': '/es/vehiculos-que-blindamos/armored-omicron-ambulance',
-    '/vehicles-we-armor/armored-pit-bull-vx': '/es/vehiculos-que-blindamos/blindado-pit-bull-vx',
-    '/vehicles-we-armor/armored-pit-bull-vx-50-cal': '/es/vehiculos-que-blindamos/blindado-pit-bull-vx-50-cal',
-    '/vehicles-we-armor/armored-pit-bull-vxt': '/es/vehiculos-que-blindamos/blindado-pit-bull-vxt',
-    '/vehicles-we-armor/armored-pit-bull-vxt-50-cal': '/es/vehiculos-que-blindamos/blindado-pit-bull-vxt-50-cal',
-    '/vehicles-we-armor/armored-pointer-mobile-command': '/es/vehiculos-que-blindamos/mando-movil-puntero-blindado',
-    '/vehicles-we-armor/armored-pointer-swat-van-sprinter': '/es/vehiculos-que-blindamos/furgoneta-blindada-de-la-swat-con-modelo-sprinter',
-    '/vehicles-we-armor/armored-pointer-swat-van-transit': '/es/vehiculos-que-blindamos/armored-pointer-swat-van-transit',
-    '/vehicles-we-armor/armored-range-rover': '/es/vehiculos-que-blindamos/telescopico-blindado',
-    '/vehicles-we-armor/armored-range-rover-sport': '/es/vehiculos-que-blindamos/blindado-range-rover-sport',
-    '/vehicles-we-armor/armored-riot-control-tactical-swat-apc-truck': '/es/vehiculos-que-blindamos/camion-blindado-antidisturbios-tactico',
-    '/vehicles-we-armor/armored-rivian-r1s': '/es/vehiculos-que-blindamos/blindado-riviano-r1s',
-    '/vehicles-we-armor/armored-rivian-r1t': '/es/vehiculos-que-blindamos/blindado-riviano-r1t',
-    '/vehicles-we-armor/armored-rolls-royce-cullinan': '/es/vehiculos-que-blindamos/rollos-blindados-royce-cullinan',
-    '/vehicles-we-armor/armored-rolls-royce-ghost': '/es/vehiculos-que-blindamos/rollos-blindados-royce-ghost',
-    '/vehicles-we-armor/armored-rolls-royce-phantom': '/es/vehiculos-que-blindamos/rollos-blindados-royce-phantom',
-    '/vehicles-we-armor/armored-tesla-cybertruck': '/es/vehiculos-que-blindamos/blindado-tesla-cybertruck',
-    '/vehicles-we-armor/armored-tesla-model-s': '/es/vehiculos-que-blindamos/blindado-tesla-modelo-s',
-    '/vehicles-we-armor/armored-tesla-model-y': '/es/vehiculos-que-blindamos/blindado-tesla-modelo-y',
-    '/vehicles-we-armor/armored-toyota-4-runner': '/es/vehiculos-que-blindamos/blindado-toyota-4-runner',
-    '/vehicles-we-armor/armored-toyota-ambulance': '/es/vehiculos-que-blindamos/blindado-toyota-ambulancia',
-    '/vehicles-we-armor/armored-toyota-camry': '/es/vehiculos-que-blindamos/blindado-toyota-camry',
-    '/vehicles-we-armor/armored-toyota-coaster': '/es/vehiculos-que-blindamos/armored-toyota-coaster',
-    '/vehicles-we-armor/armored-toyota-fortuner': '/es/vehiculos-que-blindamos/blindado-toyota-fortuner',
-    '/vehicles-we-armor/armored-toyota-hiace': '/es/vehiculos-que-blindamos/armored-toyota-hiace',
-    '/vehicles-we-armor/armored-toyota-hilux': '/es/vehiculos-que-blindamos/armored-toyota-hilux',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-300': '/es/vehiculos-que-blindamos/blindado-toyota-land-cruiser-300',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-76': '/es/vehiculos-que-blindamos/blindado-toyota-land-cruiser-76',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-78': '/es/vehiculos-que-blindamos/blindado-toyota-land-cruiser-78',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-79': '/es/vehiculos-que-blindamos/blindado-toyota-land-cruiser-79',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-us': '/es/vehiculos-que-blindamos/blindado-toyota-land-cruiser-us',
-    '/vehicles-we-armor/armored-toyota-prado': '/es/vehiculos-que-blindamos/blindado-toyota-prado',
-    '/vehicles-we-armor/armored-toyota-sequoia': '/es/vehiculos-que-blindamos/armored-toyota-sequoia',
-    '/vehicles-we-armor/armored-toyota-tacoma': '/es/vehiculos-que-blindamos/blindado-toyota-tacoma',
-    '/vehicles-we-armor/armored-toyota-tundra': '/es/vehiculos-que-blindamos/armored-toyota-tundra',
-    '/vehicles-we-armor/armored-typhoon': '/es/vehiculos-que-blindamos/blindado-tifon',
-    '/vehicles-we-armor/armored-volkswagen-atlas': '/es/vehiculos-que-blindamos/armored-volkswagen-atlas',
-
     // Available Now – Listing
     '/armored-vehicles-for-sale': '/es/vehiculos-blindados-en-venta',
 
@@ -254,101 +151,16 @@ const URL_MAPPINGS = {
     '/available-now/type/armored-rental': '/es/disponible-ahora/tipo/alquiler-blindados',
     '/available-now/type/armored-vans-and-buses': '/es/disponible-ahora/tipo/furgonetas-y-autobuses-blindados',
 
-    // Available Now – Individual Vehicles
-    '/available-now/armored-cadillac-escalade-esv-4wd-3601': '/es/disponible-ahora/blindado-cadillac-escalade-esv-4wd-3601',
-    '/available-now/armored-chevrolet-suburban-high-country-2562': '/es/disponible-ahora/blindado-chevrolet-suburban-high-country-2562',
-    '/available-now/armored-condor-6300': '/es/disponible-ahora/armored-condor-6300',
-    '/available-now/armored-ford-f-350-lariat-0101': '/es/disponible-ahora/armored-ford-f-350-lariat-0101',
-    '/available-now/armored-ford-f-350-lariat-3964': '/es/disponible-ahora/armored-ford-f-350-lariat-3964',
-    '/available-now/armored-gmc-yukon-denali-xl-3329': '/es/disponible-ahora/armored-gmc-yukon-denali-xl-3329',
-    '/available-now/armored-mercedes-benz-g63-amg-6773': '/es/disponible-ahora/armored-mercedes-benz-g63-amg-6773',
-    '/available-now/armored-mercedes-benz-s580-5179': '/es/disponible-ahora/armored-mercedes-benz-s580-5179',
-    '/available-now/armored-mercedes-benz-s560-5805': '/es/disponible-ahora/armored-mercedes-benz-s560-5805',
-    '/available-now/armored-mercedes-benz-s580-8905bach': '/es/disponible-ahora/armored-mercedes-benz-s580-8905bach',
-    '/available-now/armored-mercedes-benz-s580-maybach-7643': '/es/disponible-ahora/armored-mercedes-benz-s580-maybach-7643',
-    '/available-now/armored-pointer-van-1600': '/es/disponible-ahora/armored-pointer-van-1600',
-    '/available-now/armored-range-rover-autobiography-lwb-0058': '/es/disponible-ahora/armored-range-rover-autobiography-lwb-0058',
-    '/available-now/armored-swat-truck-pit-bull-vx-2558': '/es/disponible-ahora/armored-swat-truck-pit-bull-vx-2558',
-    '/available-now/armored-swat-truck-pit-bull-vx-4370': '/es/disponible-ahora/armored-swat-truck-pit-bull-vx-4370',
-    '/available-now/armored-toyota-land-cruiser-300-1723': '/es/disponible-ahora/armored-toyota-land-cruiser-300-gxr-1723',
-    '/available-now/armored-toyota-land-cruiser-300-5978': '/es/disponible-ahora/armored-toyota-land-cruiser-300-gxr-5978',
-    '/available-now/tactical-armored-apc-cuda-5017': '/es/disponible-ahora/tactical-armored-apc-cuda-5017',
-
     // Rental Vehicles
     '/rental-vehicles': '/es/vehiculos-de-renta',
-    '/rental-vehicles/armored-range-rover-autobiography-lwb-0058': '/es/vehiculos-de-renta/armored-range-rover-autobiography-lwb-0058',
 
     // Blog
     '/blog': '/es/blog',
-    '/blog/3-reasons-to-consider-purchasing-an-armored-vehicle': '/es/blog/3-razones-para-considerar-la-compra-de-un-vehiculo-acorazado',
-    '/blog/alpine-armoring-pit-bull': '/es/blog/alpine-armoring-pit-bull',
-    '/blog/armored-vehicles-3-steps-to-help-you-find-the-right-one': '/es/blog/vehiculos-blindados-3-pasos-para-encontrar-el-vehiculo-adecuado',
-    '/blog/bridging-the-gap-between-tactical-requirements-and-luxury-expectations': '/es/blog/salvar-la-distancia-entre-los-requisitos-tacticos-y-las-expectativas-de-lujo',
-    '/blog/bulletproof-mercedes-amg-g63': '/es/blog/a-prueba-de-balas-mercedes-amg-g63',
-    '/blog/how-armored-vehicles-provide-peace-of-mind-for-families': '/es/blog/como-los-vehiculos-acorazados-brindan-tranquilidad-a-las-familias',
-    '/blog/how-bulletproof-glass-works': '/es/blog/como-funciona-el-cristal-antibalas',
-    '/blog/how-run-flat-tires-keep-you-moving-in-a-crisis': '/es/blog/como-los-neumaticos-de-bloqueo-te-mueven-en-la-crisis',
-    '/blog/top-10-bulletproof-cars-the-most-desired-armored-vehicles-in-the-world': '/es/blog/top-10-coches-antibalas-los-vehiculos-acorazados-mas-deseados-del-mundo',
-    '/blog/top-security-measures': '/es/blog/medidas-de-maxim-seguridad',
-    '/blog/understanding-armor-levels-in-vehicles-nij-cen-and-vpam-standards-explained': '/es/blog/comprension-de-niveles-de-blindaje-en-vehiculos-nij-cen-y-vpam-normas-explicadas',
-    '/blog/what-makes-an-armored-car-more-secure-than-other-cars': '/es/blog/por-que-un-coche-blindado-es-mas-seguro-que-otros-coches',
-    '/blog/what-you-should-know-about-armored-cars': '/es/blog/lo-que-debe-saber-sobre-los-coches-blindados',
-    '/blog/why-the-ultra-wealthy-choose-custom-armored-vehicles': '/es/blog/por-que-los-ultra-salvajes-eligen-vehiculos-blindados-a-medida',
-    '/blog/how-much-does-an-armored-vehicle-cost': '/es/blog/cuanto-cuesta-un-vehiculo-armado',
-    '/blog/armored-electric-vehicles-guide': '/es/blog/guia-de-vehiculos-electricos-blindados',
-    '/blog/armored-cars-for-professional-athletes': '/es/blog/coches-blindados-para-atletas-profesionales',
 
     // News
     '/news': '/es/noticias',
-    '/news/alpine-armoring-featured-autoevolution': '/es/noticias/alpine-armoring-featured-autoevolution',
-    '/news/alpine-armoring-featured-in-car-and-driver-magazine': '/es/noticias/alpine-armoring-aparece-en-la-revista-car-and-driver',
-    '/news/alpine-armoring-featured-in-motortrend': '/es/noticias/alpine-armoring-en-motortrend',
-    '/news/alpine-armoring-featured-on-the-drive-com': '/es/noticias/alpine-armoring-en-the-drive-com',
-    '/news/alpine-armoring-mastiff-featured-on-hot-cars-com': '/es/noticias/mastin-alpino-blindado-presentado-en-hot-cars-com',
-    '/news/alpine-ceo-featured-in-cbs-money-watch-article': '/es/noticias/el-director-ejecutivo-de-alpine-aparece-en-un-articulo-de-cbs-money-watch',
-    '/news/alpine-donates-pit-bull-vx-to-tunisia': '/es/noticias/alpine-dona-un-pitbull-vx-a-tunez',
-    '/news/alpine-featured-on-hot-cars-com': '/es/noticias/alpine-aparece-en-hot-cars-com',
-    '/news/alpine-pit-bull-featured-in-car-and-driver': '/es/noticias/pitbull-alpino-en-car-and-driver',
-    '/news/armored-rolls-royce-cullinan': '/es/noticias/rollos-blindados-royce-cullinan',
-    '/news/armored-tesla-model-s-withstands-live-fire-ballistic-testing': '/es/noticias/el-tesla-modelo-s-blindado-resiste-pruebas-balisticas-con-fuego-real',
-    '/news/iacp-press-release': '/es/noticias/iacp-comunicado-de-prensa',
-    '/news/introducing-mastiff': '/es/noticias/introduccion-mastiff',
-    '/news/motor-trend-highlights-alpine-armoring': '/es/noticias/motor-trend-aspectos-destacados-del-blindaje-alpino',
-    '/news/next-gen-pitbull-vxt-press-release': '/es/noticias/nueva-generacion-pitbull-vxt-comunicado-de-prensa',
-    '/news/pitbull-autoevolution-feature': '/es/noticias/pitbull-autoevolution-feature',
-    '/news/richmond-police-department-unveils-pit-bull-vx': '/es/noticias/el-departamento-de-policia-de-richmond-presenta-el-pitbull-vx',
-    '/news/roswell-pds-newest-addition-alpine-armoring-pit-bull-vx': '/es/noticias/policia-de-roswell-alpine-armoring-pit-bull-vx',
-    '/news/typhoon-pressrelease': '/es/noticias/typhoon-comunicado-de-prensa',
 
-    // FAQs – Categories
     '/faqs': '/es/preguntas-frecuentes',
-    '/faqs/product-information': '/es/preguntas-frecuentes/informacion-sobre-el-producto',
-    '/faqs/safety-and-security': '/es/preguntas-frecuentes/seguridad-y-proteccion',
-    '/faqs/purchasing-and-ordering': '/es/preguntas-frecuentes/compras-y-pedidos',
-    '/faqs/customization': '/es/preguntas-frecuentes/personalizacion',
-    '/faqs/ballistic-protection': '/es/preguntas-frecuentes/proteccion-balistica',
-    '/faqs/maintenance-and-support': '/es/preguntas-frecuentes/mantenimiento-y-asistencia',
-
-    // FAQs – Individual Articles
-    '/faqs/are-the-suspension-and-brakes-upgraded-to-allow-for-the-extra-weight': '/es/preguntas-frecuentes/estan-las-suspensiones-y-los-frenos-mejorados-para-soportar-el-peso-extra',
-    '/faqs/can-civilians-buy-armored-vehicles-in-the-usa': '/es/preguntas-frecuentes/pueden-los-civiles-comprar-vehiculos-blindados-en-us',
-    '/faqs/can-i-bulletproof-any-vehicle': '/es/preguntas-frecuentes/puedo-blindar-cualquier-vehiculo',
-    '/faqs/can-i-just-add-bulletproof-glass-to-my-vehicle': '/es/preguntas-frecuentes/puedo-anadir-gafas-antibalas-a-mi-vehiculo',
-    '/faqs/can-i-send-you-my-vehicle-to-armor': '/es/preguntas-frecuentes/puedo-enviarte-mi-vehiculo-para-armarme',
-    '/faqs/do-i-need-a-special-license-to-drive-an-armored-car-in-the-united-states': '/es/preguntas-frecuentes/necesito-un-permiso-especial-para-conducir-un-coche-blindado-en-estados-unidos',
-    '/faqs/do-i-need-an-export-license-to-ship-armored-vehicles-outside-of-the-united-states': '/es/preguntas-frecuentes/necesito-una-licencia-de-exportacion-para-transportar-vehiculos-blindados-fuera-de-los-estados-unidos',
-    '/faqs/how-do-i-insure-my-armored-car': '/es/preguntas-frecuentes/como-asegurar-mi-coche-blindado',
-    '/faqs/how-do-i-know-what-protection-level-i-need': '/es/preguntas-frecuentes/como-se-que-nivel-de-proteccion-necesito',
-    '/faqs/how-do-i-pay-for-a-vehicle-and-does-alpine-offer-financing': '/es/preguntas-frecuentes/como-pago-un-vehiculo-y-ofrece-alpine-financiacion',
-    '/faqs/how-does-a-warranty-work-on-the-vehicle-itself-and-the-armoring-parts': '/es/preguntas-frecuentes/como-funciona-una-garantia-para-el-vehiculo-y-sus-piezas',
-    '/faqs/how-local-police-can-apply-for-federal-or-homeland-security-grants': '/es/preguntas-frecuentes/si-somos-una-jurisdiccion-de-policia-local-como-solicitamos-una-subvencion-federal-estatal-seguridad-hogar-etc',
-    '/faqs/how-long-does-it-take-to-have-a-vehicle-armored': '/es/preguntas-frecuentes/cuanto-tiempo-se-necesita-para-tener-un-vehiculo-blindado',
-    '/faqs/how-much-armored-weight-is-usually-added-to-these-vehicles': '/es/preguntas-frecuentes/cuanto-peso-adicional-se-suele-anadir-a-estos-vehiculos',
-    '/faqs/how-much-does-it-cost-to-get-an-armored-vehicle': '/es/preguntas-frecuentes/cuanto-cuesta-adquirir-un-vehiculo-blindado',
-    '/faqs/how-thick-is-bulletproof-glass': '/es/preguntas-frecuentes/que-grosor-tiene-el-cristal-antibalas',
-    '/faqs/is-there-a-training-course-that-i-can-take-to-learn-to-operate-an-armored-car': '/es/preguntas-frecuentes/existe-un-curso-de-formacion-para-aprender-a-manejar-un-vehiculo-blindado',
-    '/faqs/what-do-people-mean-by-armored-vehicles': '/es/preguntas-frecuentes/que-entiende-la-gente-por-vehiculos-armados',
-    '/faqs/why-do-people-need-armored-cars': '/es/preguntas-frecuentes/por-que-necesitan-las-personas-coches-blindados',
 
     // Locations – Listing only (individual locations handled by regex)
     '/locations-we-serve': '/es/ubicaciones-que-servimos',
@@ -371,10 +183,6 @@ const URL_MAPPINGS = {
     '/media': '/fr/medias',
     '/media/videos': '/fr/medias/videos',
     '/media/trade-shows': '/fr/medias/salons-professionnels',
-
-    // Authors
-    '/author/laila-asbergs': '/fr/auteur/laila-asbergs',
-    '/author/dan-diana': '/fr/auteur/dan-diana',
 
     // Vehicles We Armor – Listing + Make Filters
     '/vehicles-we-armor': '/fr/vehicules-que-nous-blindons',
@@ -425,105 +233,6 @@ const URL_MAPPINGS = {
     '/vehicles-we-armor/type/armored-rental': '/fr/vehicules-que-nous-blindons/type/location-blindee',
     '/vehicles-we-armor/type/armored-vans-and-buses': '/fr/vehicules-que-nous-blindons/type/fourgons-et-autobus-blindes',
 
-    // Vehicles We Armor – Individual Vehicles
-    '/vehicles-we-armor/armored-audi-a8': '/fr/vehicules-que-nous-blindons/audi-a8-blindee',
-    '/vehicles-we-armor/armored-audi-q7': '/fr/vehicules-que-nous-blindons/audi-q7-blindee',
-    '/vehicles-we-armor/armored-audi-q8': '/fr/vehicules-que-nous-blindons/audi-q8-blindee',
-    '/vehicles-we-armor/armored-audi-s8': '/fr/vehicules-que-nous-blindons/audi-s8-blindee',
-    '/vehicles-we-armor/armored-bentley-bentayga': '/fr/vehicules-que-nous-blindons/bentley-bentayga-blindee',
-    '/vehicles-we-armor/armored-bentley-flying-spur': '/fr/vehicules-que-nous-blindons/bentley-flying-spur-blindee',
-    '/vehicles-we-armor/armored-bmw-7-series': '/fr/vehicules-que-nous-blindons/bmw-serie-7-blindee',
-    '/vehicles-we-armor/armored-bmw-i7': '/fr/vehicules-que-nous-blindons/bmw-i7-blindee',
-    '/vehicles-we-armor/armored-bmw-x5': '/fr/vehicules-que-nous-blindons/bmw-x5-blindee',
-    '/vehicles-we-armor/armored-bmw-x7': '/fr/vehicules-que-nous-blindons/bmw-x7-blindee',
-    '/vehicles-we-armor/armored-bmw-xm': '/fr/vehicules-que-nous-blindons/bmw-xm-blindee',
-    '/vehicles-we-armor/armored-bulldog-swat-truck': '/fr/vehicules-que-nous-blindons/camion-blinde-de-type-bulldog-pour-les-forces-dintervention',
-    '/vehicles-we-armor/armored-cadillac-escalade': '/fr/vehicules-que-nous-blindons/cadillac-escalade-blindee',
-    '/vehicles-we-armor/armored-cadillac-escalade-esv': '/fr/vehicules-que-nous-blindons/cadillac-escalade-esv-blindee',
-    '/vehicles-we-armor/armored-cadillac-escalade-iq': '/fr/vehicules-que-nous-blindons/cadillac-escalade-blindee-iq',
-    '/vehicles-we-armor/armored-cadillac-escalade-v': '/fr/vehicules-que-nous-blindons/cadillac-escalade-v-blindee',
-    '/vehicles-we-armor/armored-chevrolet-silverado-1500': '/fr/vehicules-que-nous-blindons/chevrolet-silverado-1500-blinde',
-    '/vehicles-we-armor/armored-chevrolet-silverado-3500': '/fr/vehicules-que-nous-blindons/chevrolet-silverado-3500-blinde',
-    '/vehicles-we-armor/armored-chevrolet-suburban': '/fr/vehicules-que-nous-blindons/chevrolet-suburban-blindee',
-    '/vehicles-we-armor/armored-chevrolet-tahoe': '/fr/vehicules-que-nous-blindons/chevrolet-tahoe-blinde',
-    '/vehicles-we-armor/armored-chevy-express-cit-van': '/fr/vehicules-que-nous-blindons/chevy-express-cit-van-blindee',
-    '/vehicles-we-armor/armored-condor-tactical-suv': '/fr/vehicules-que-nous-blindons/suv-tactique-blinde-condor',
-    '/vehicles-we-armor/armored-cuda-apc-swat': '/fr/vehicules-que-nous-blindons/vehicule-blinde-cuda-apc-swat',
-    '/vehicles-we-armor/armored-cyclone': '/fr/vehicules-que-nous-blindons/cyclone-blinde',
-    '/vehicles-we-armor/armored-ford-expedition': '/fr/vehicules-que-nous-blindons/expedition-du-ford-blinde',
-    '/vehicles-we-armor/armored-ford-explorer': '/fr/vehicules-que-nous-blindons/ford-explorer-blinde',
-    '/vehicles-we-armor/armored-ford-explorer-interceptor-ppv': '/fr/vehicules-que-nous-blindons/ford-explorer-interceptor-blinde-ppv',
-    '/vehicles-we-armor/armored-ford-f-150': '/fr/vehicules-que-nous-blindons/ford-f-150-blinde',
-    '/vehicles-we-armor/armored-ford-f-350': '/fr/vehicules-que-nous-blindons/ford-f-350-blinde',
-    '/vehicles-we-armor/armored-ford-f-350-cit-truck': '/fr/vehicules-que-nous-blindons/camion-ford-f-350-blinde',
-    '/vehicles-we-armor/armored-ford-transit-cit': '/fr/vehicules-que-nous-blindons/armored-ford-transit-cit',
-    '/vehicles-we-armor/armored-genesis-g90': '/fr/vehicules-que-nous-blindons/armored-genesis-g90',
-    '/vehicles-we-armor/armored-genesis-gv-80': '/fr/vehicules-que-nous-blindons/armored-genesis-gv-80',
-    '/vehicles-we-armor/armored-gmc-savana-cit-van': '/fr/vehicules-que-nous-blindons/gmc-savana-cit-van-blindee',
-    '/vehicles-we-armor/armored-gmc-sierra-1500': '/fr/vehicules-que-nous-blindons/gmc-sierra-1500-blinde',
-    '/vehicles-we-armor/armored-gmc-yukon': '/fr/vehicules-que-nous-blindons/gmc-yukon-blinde',
-    '/vehicles-we-armor/armored-gmc-yukon-xl': '/fr/vehicules-que-nous-blindons/gmc-yukon-xl-blinde',
-    '/vehicles-we-armor/armored-grand-wagoneer': '/fr/vehicules-que-nous-blindons/grand-wagoneer-blinde',
-    '/vehicles-we-armor/armored-honda-odyssey': '/fr/vehicules-que-nous-blindons/honda-odyssey-blindee',
-    '/vehicles-we-armor/armored-hummer-ev-suv': '/fr/vehicules-que-nous-blindons/hummer-blinde-electrique-suv',
-    '/vehicles-we-armor/armored-ineos-grenadier': '/fr/vehicules-que-nous-blindons/arme-ineos-grenadier',
-    '/vehicles-we-armor/armored-infiniti-qx-80': '/fr/vehicules-que-nous-blindons/armored-infiniti-qx-80',
-    '/vehicles-we-armor/armored-international-mv-series-cit-truck': '/fr/vehicules-que-nous-blindons/serie-mv-darmored-international-camion-cit',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee': '/fr/vehicules-que-nous-blindons/jeep-blindee-grand-cherokee',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee-l': '/fr/vehicules-que-nous-blindons/jeep-blindee-grand-cherokee-l',
-    '/vehicles-we-armor/armored-lamborghini-urus': '/fr/vehicules-que-nous-blindons/lamborghini-urus-blindee',
-    '/vehicles-we-armor/armored-land-rover-defender-110': '/fr/vehicules-que-nous-blindons/land-rover-defender-110-blinde',
-    '/vehicles-we-armor/armored-lexus-ls500': '/fr/vehicules-que-nous-blindons/lexus-ls-500-blindee',
-    '/vehicles-we-armor/armored-lexus-lx': '/fr/vehicules-que-nous-blindons/lexus-lx-blindee',
-    '/vehicles-we-armor/armored-lincoln-aviator': '/fr/vehicules-que-nous-blindons/lincoln-aviator-blindee',
-    '/vehicles-we-armor/armored-lincoln-navigator': '/fr/vehicules-que-nous-blindons/lincoln-navigator-blindee',
-    '/vehicles-we-armor/armored-mastiff-50-cal-truck': '/fr/vehicules-que-nous-blindons/camion-blinde-equipe-dun-mastiff-de-calibre-50',
-    '/vehicles-we-armor/armored-mercedes-benz-g-class': '/fr/vehicules-que-nous-blindons/mercedes-benz-classe-g-blindee',
-    '/vehicles-we-armor/armored-mercedes-benz-g580-ev': '/fr/vehicules-que-nous-blindons/mercedes-benz-g580-ev-blindee',
-    '/vehicles-we-armor/armored-mercedes-benz-gle': '/fr/vehicules-que-nous-blindons/mercedes-benz-gle-blindee',
-    '/vehicles-we-armor/armored-mercedes-benz-gls': '/fr/vehicules-que-nous-blindons/mercedes-benz-gls-blindee',
-    '/vehicles-we-armor/armored-mercedes-benz-s580-s-class': '/fr/vehicules-que-nous-blindons/mercedes-benz-classe-s-s580-blindee',
-    '/vehicles-we-armor/armored-mercedes-maybach-gls': '/fr/vehicules-que-nous-blindons/mercedes-maybach-gls-blindee',
-    '/vehicles-we-armor/armored-mercedes-maybach-s-class': '/fr/vehicules-que-nous-blindons/mercedes-maybach-classe-s-blindee',
-    '/vehicles-we-armor/armored-nissan-patrol': '/fr/vehicules-que-nous-blindons/nissan-patrol-blinde',
-    '/vehicles-we-armor/armored-omicron-ambulance': '/fr/vehicules-que-nous-blindons/ambulance-blindee-omicron',
-    '/vehicles-we-armor/armored-pit-bull-vx': '/fr/vehicules-que-nous-blindons/pitbull-blinde-vx',
-    '/vehicles-we-armor/armored-pit-bull-vx-50-cal': '/fr/vehicules-que-nous-blindons/pitbull-blinde-vx-calibre-50',
-    '/vehicles-we-armor/armored-pit-bull-vxt': '/fr/vehicules-que-nous-blindons/armored-pit-bull-vxt',
-    '/vehicles-we-armor/armored-pit-bull-vxt-50-cal': '/fr/vehicules-que-nous-blindons/pitbull-blinde-vxt-calibre-50',
-    '/vehicles-we-armor/armored-pointer-mobile-command': '/fr/vehicules-que-nous-blindons/vehicule-blinde-de-commandement-mobile',
-    '/vehicles-we-armor/armored-pointer-swat-van-sprinter': '/fr/vehicules-que-nous-blindons/fourgon-blinde-de-la-swat-sprinter',
-    '/vehicles-we-armor/armored-pointer-swat-van-transit': '/fr/vehicules-que-nous-blindons/fourgon-blinde-de-transport-de-fonds',
-    '/vehicles-we-armor/armored-range-rover': '/fr/vehicules-que-nous-blindons/range-rover-blinde',
-    '/vehicles-we-armor/armored-range-rover-sport': '/fr/vehicules-que-nous-blindons/range-rover-sport-blinde',
-    '/vehicles-we-armor/armored-riot-control-tactical-swat-apc-truck': '/fr/vehicules-que-nous-blindons/camion-blinde-de-controle-des-emeutes-tactique-swat-apc',
-    '/vehicles-we-armor/armored-rivian-r1s': '/fr/vehicules-que-nous-blindons/rivian-r1s-blinde',
-    '/vehicles-we-armor/armored-rivian-r1t': '/fr/vehicules-que-nous-blindons/rivian-r1t-blinde',
-    '/vehicles-we-armor/armored-rolls-royce-cullinan': '/fr/vehicules-que-nous-blindons/rolls-royce-cullinan-blindee',
-    '/vehicles-we-armor/armored-rolls-royce-ghost': '/fr/vehicules-que-nous-blindons/rolls-royce-ghost-blindee',
-    '/vehicles-we-armor/armored-rolls-royce-phantom': '/fr/vehicules-que-nous-blindons/rolls-royce-phantom-blindee',
-    '/vehicles-we-armor/armored-tesla-cybertruck': '/fr/vehicules-que-nous-blindons/tesla-cybertruck-blinde',
-    '/vehicles-we-armor/armored-tesla-model-s': '/fr/vehicules-que-nous-blindons/tesla-model-s-blindee',
-    '/vehicles-we-armor/armored-tesla-model-y': '/fr/vehicules-que-nous-blindons/tesla-model-y-blindee',
-    '/vehicles-we-armor/armored-toyota-4-runner': '/fr/vehicules-que-nous-blindons/toyota-4runner-blindee',
-    '/vehicles-we-armor/armored-toyota-ambulance': '/fr/vehicules-que-nous-blindons/ambulance-toyota-blindee',
-    '/vehicles-we-armor/armored-toyota-camry': '/fr/vehicules-que-nous-blindons/toyota-camry-blindee',
-    '/vehicles-we-armor/armored-toyota-coaster': '/fr/vehicules-que-nous-blindons/toyota-coaster-blindee',
-    '/vehicles-we-armor/armored-toyota-fortuner': '/fr/vehicules-que-nous-blindons/toyota-fortuner-blinde',
-    '/vehicles-we-armor/armored-toyota-hiace': '/fr/vehicules-que-nous-blindons/toyota-hiace-blinde',
-    '/vehicles-we-armor/armored-toyota-hilux': '/fr/vehicules-que-nous-blindons/toyota-hilux-blinde',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-300': '/fr/vehicules-que-nous-blindons/toyota-land-cruiser-300-blinde',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-76': '/fr/vehicules-que-nous-blindons/toyota-land-cruiser-blinde-76',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-78': '/fr/vehicules-que-nous-blindons/toyota-land-cruiser-78-blinde',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-79': '/fr/vehicules-que-nous-blindons/toyota-land-cruiser-79-blinde',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-us': '/fr/vehicules-que-nous-blindons/toyota-land-cruiser-blinde-etats-unis',
-    '/vehicles-we-armor/armored-toyota-prado': '/fr/vehicules-que-nous-blindons/toyota-prado-blinde',
-    '/vehicles-we-armor/armored-toyota-sequoia': '/fr/vehicules-que-nous-blindons/toyota-sequoia-blindee',
-    '/vehicles-we-armor/armored-toyota-tacoma': '/fr/vehicules-que-nous-blindons/toyota-tacoma-blinde',
-    '/vehicles-we-armor/armored-toyota-tundra': '/fr/vehicules-que-nous-blindons/toyota-tundra-blindee',
-    '/vehicles-we-armor/armored-typhoon': '/fr/vehicules-que-nous-blindons/tempete-blindee',
-    '/vehicles-we-armor/armored-volkswagen-atlas': '/fr/vehicules-que-nous-blindons/volkswagen-atlas-blindee',
-
     // Available Now – Listing
     '/armored-vehicles-for-sale': '/fr/vehicules-blindes-a-vendre',
 
@@ -540,101 +249,16 @@ const URL_MAPPINGS = {
     '/available-now/type/armored-rental': '/fr/disponible-maintenant/type/location-blindee',
     '/available-now/type/armored-vans-and-buses': '/fr/disponible-maintenant/type/fourgons-et-autobus-blindes',
 
-    // Available Now – Individual Vehicles
-    '/available-now/armored-cadillac-escalade-esv-4wd-3601': '/fr/disponible-maintenant/cadillac-escalade-esv-blindee-a-quatre-roues-motrices-3601',
-    '/available-now/armored-chevrolet-suburban-high-country-2562': '/fr/disponible-maintenant/chevrolet-suburban-high-country-blindee-2562',
-    '/available-now/armored-condor-6300': '/fr/disponible-maintenant/armored-condor-6300',
-    '/available-now/armored-ford-f-350-lariat-0101': '/fr/disponible-maintenant/ford-f-350-lariat-blinde-0101',
-    '/available-now/armored-ford-f-350-lariat-3964': '/fr/disponible-maintenant/ford-f-350-lariat-blinde-3964',
-    '/available-now/armored-gmc-yukon-denali-xl-3329': '/fr/disponible-maintenant/gmc-yukon-denali-xl-blinde-3329',
-    '/available-now/armored-mercedes-benz-g63-amg-6773': '/fr/disponible-maintenant/mercedes-benz-g63-amg-blindee-6773',
-    '/available-now/armored-mercedes-benz-s580-5179': '/fr/disponible-maintenant/mercedes-benz-s580-blindee-5179',
-    '/available-now/armored-mercedes-benz-s560-5805': '/fr/disponible-maintenant/mercedes-benz-s560-blindee-5805',
-    '/available-now/armored-mercedes-benz-s580-8905bach': '/fr/disponible-maintenant/mercedes-benz-s580-blindee-8905bach',
-    '/available-now/armored-mercedes-benz-s580-maybach-7643': '/fr/disponible-maintenant/armored-mercedes-benz-s580-maybach-7643',
-    '/available-now/armored-pointer-van-1600': '/fr/disponible-maintenant/fourgon-blinde-de-transport-de-fonds-1600',
-    '/available-now/armored-range-rover-autobiography-lwb-0058': '/fr/disponible-maintenant/range-rover-autobiography-lwb-blindee-0058',
-    '/available-now/armored-swat-truck-pit-bull-vx-2558': '/fr/disponible-maintenant/camion-blinde-du-swat-pitbull-vx-2558',
-    '/available-now/armored-swat-truck-pit-bull-vx-4370': '/fr/disponible-maintenant/camion-blinde-du-swat-pitbull-vx-4370',
-    '/available-now/armored-toyota-land-cruiser-300-1723': '/fr/disponible-maintenant/toyota-land-cruiser-300-blinde-1723',
-    '/available-now/armored-toyota-land-cruiser-300-5978': '/fr/disponible-maintenant/toyota-land-cruiser-300-blinde-5978',
-    '/available-now/tactical-armored-apc-cuda-5017': '/fr/disponible-maintenant/vehicule-blinde-de-transport-de-troupes-tactique-cuda-5017',
-
     // Rental Vehicles
     '/rental-vehicles': '/fr/vehicules-de-location',
-    '/rental-vehicles/armored-range-rover-autobiography-lwb-0058': '/fr/vehicules-de-location/range-rover-autobiography-lwb-blindee-0058',
 
     // Blog
     '/blog': '/fr/blog',
-    '/blog/3-reasons-to-consider-purchasing-an-armored-vehicle': '/fr/blog/3-raisons-denvisager-lachat-dun-vehicule-blinde',
-    '/blog/alpine-armoring-pit-bull': '/fr/blog/alpine-armoring-pitbull',
-    '/blog/armored-vehicles-3-steps-to-help-you-find-the-right-one': '/fr/blog/vehicules-blindes-3-etapes-pour-vous-aider-a-trouver-celui-qui-vous-convient',
-    '/blog/bridging-the-gap-between-tactical-requirements-and-luxury-expectations': '/fr/blog/combler-le-fosse-entre-les-exigences-tactiques-et-les-attentes-en-matiere-de-luxe',
-    '/blog/bulletproof-mercedes-amg-g63': '/fr/blog/mercedes-amg-g63-blindee',
-    '/blog/how-armored-vehicles-provide-peace-of-mind-for-families': '/fr/blog/comment-les-vehicules-blindes-apportent-une-securite-desprit-aux-familles',
-    '/blog/how-bulletproof-glass-works': '/fr/blog/comment-fonctionne-le-verre-pare-balles',
-    '/blog/how-run-flat-tires-keep-you-moving-in-a-crisis': '/fr/blog/comment-les-pneus-run-flat-vous-permettent-de-continuer-a-rouler-en-cas-durgence',
-    '/blog/top-10-bulletproof-cars-the-most-desired-armored-vehicles-in-the-world': '/fr/blog/top-10-des-voitures-blindees-les-vehicules-blindes-les-plus-convoites-au-monde',
-    '/blog/top-security-measures': '/fr/blog/mesures-de-securite-de-haut-niveau',
-    '/blog/understanding-armor-levels-in-vehicles-nij-cen-and-vpam-standards-explained': '/fr/blog/comprendre-les-niveaux-de-blindage-des-vehicules-explication-des-normes-nij-cen-et-vpam',
-    '/blog/what-makes-an-armored-car-more-secure-than-other-cars': '/fr/blog/quest-ce-qui-rend-un-vehicule-blinde-plus-sur-que-les-autres-voitures',
-    '/blog/what-you-should-know-about-armored-cars': '/fr/blog/ce-quil-faut-savoir-sur-les-vehicules-blindes',
-    '/blog/why-the-ultra-wealthy-choose-custom-armored-vehicles': '/fr/blog/pourquoi-les-personnes-extremement-riches-choisissent-elles-des-vehicules-blindes-sur-mesure',
-    '/blog/how-much-does-an-armored-vehicle-cost': '/fr/blog/combien-coute-un-vehicule-blinde',
-    '/blog/armored-electric-vehicles-guide': '/fr/blog/guide-des-vehicules-electriques-blindes',
-    '/blog/armored-cars-for-professional-athletes': '/fr/blog/voitures-blindees-pour-les-sportifs-professionnels',
 
     // News
     '/news': '/fr/actualites',
-    '/news/alpine-armoring-featured-autoevolution': '/fr/actualites/alpine-armoring-en-vedette-autoevolution',
-    '/news/alpine-armoring-featured-in-car-and-driver-magazine': '/fr/actualites/alpine-armoring-a-lhonneur-dans-le-magazine-car-and-driver',
-    '/news/alpine-armoring-featured-in-motortrend': '/fr/actualites/alpine-armoring-a-lhonneur-dans-motor-trend',
-    '/news/alpine-armoring-featured-on-the-drive-com': '/fr/actualites/alpine-armoring-en-vedette-sur-the-drive-com',
-    '/news/alpine-armoring-mastiff-featured-on-hot-cars-com': '/fr/actualites/alpine-armoring-mastiff-en-vedette-sur-hotcarscom',
-    '/news/alpine-ceo-featured-in-cbs-money-watch-article': '/fr/actualites/le-pdg-dalpine-mis-a-lhonneur-dans-un-article-de-cbs-moneywatch',
-    '/news/alpine-donates-pit-bull-vx-to-tunisia': '/fr/actualites/alpine-fait-don-dun-pitbull-vx-a-la-tunisie',
-    '/news/alpine-featured-on-hot-cars-com': '/fr/actualites/alpine-en-vedette-sur-hotcarscom',
-    '/news/alpine-pit-bull-featured-in-car-and-driver': '/fr/actualites/un-pitbull-alpin-a-lhonneur-dans-car-and-driver',
-    '/news/armored-rolls-royce-cullinan': '/fr/actualites/rolls-royce-cullinan-blindee',
-    '/news/armored-tesla-model-s-withstands-live-fire-ballistic-testing': '/fr/actualites/une-tesla-model-s-blindee-resiste-a-des-essais-balistiques-en-conditions-reelles',
-    '/news/iacp-press-release': '/fr/actualites/communique-de-presse-de-liacp',
-    '/news/introducing-mastiff': '/fr/actualites/presentation-du-mastiff',
-    '/news/motor-trend-highlights-alpine-armoring': '/fr/actualites/les-points-forts-de-motor-trend-alpine-armoring',
-    '/news/next-gen-pitbull-vxt-press-release': '/fr/actualites/communique-de-presse-sur-le-pitbull-vxt-nouvelle-generation',
-    '/news/pitbull-autoevolution-feature': '/fr/actualites/pitbull-autoevolution-article',
-    '/news/richmond-police-department-unveils-pit-bull-vx': '/fr/actualites/le-service-de-police-de-richmond-devoile-le-pit-bull-vx',
-    '/news/roswell-pds-newest-addition-alpine-armoring-pit-bull-vx': '/fr/actualites/roswell-pds-nouvelle-acquisition-alpine-armoring-pit-bull-vx',
-    '/news/typhoon-pressrelease': '/fr/actualites/communique-de-presse-sur-le-typhon',
 
-    // FAQs – Categories
     '/faqs': '/fr/faq',
-    '/faqs/product-information': '/fr/faq/informations-sur-le-produit',
-    '/faqs/safety-and-security': '/fr/faq/securite',
-    '/faqs/purchasing-and-ordering': '/fr/faq/achats-et-commandes',
-    '/faqs/customization': '/fr/faq/personnalisation',
-    '/faqs/ballistic-protection': '/fr/faq/protection-balistique',
-    '/faqs/maintenance-and-support': '/fr/faq/maintenance-et-assistance',
-
-    // FAQs – Individual Articles
-    '/faqs/are-the-suspension-and-brakes-upgraded-to-allow-for-the-extra-weight': '/fr/faq/la-suspension-et-les-freins-ont-ils-ete-ameliores-pour-supporter-ce-surpoids',
-    '/faqs/can-civilians-buy-armored-vehicles-in-the-usa': '/fr/faq/les-civils-peuvent-ils-acheter-des-vehicules-blindes-aux-etats-unis',
-    '/faqs/can-i-bulletproof-any-vehicle': '/fr/faq/puis-je-blinder-nimporte-quel-vehicule',
-    '/faqs/can-i-just-add-bulletproof-glass-to-my-vehicle': '/fr/faq/puis-je-simplement-installer-du-verre-pare-balles-sur-mon-vehicule',
-    '/faqs/can-i-send-you-my-vehicle-to-armor': '/fr/faq/puis-je-vous-envoyer-mon-vehicule-pour-le-blindage',
-    '/faqs/do-i-need-a-special-license-to-drive-an-armored-car-in-the-united-states': '/fr/faq/faut-il-un-permis-special-pour-conduire-un-vehicule-blinde-aux-etats-unis',
-    '/faqs/do-i-need-an-export-license-to-ship-armored-vehicles-outside-of-the-united-states': '/fr/faq/ai-je-besoin-dune-licence-dexportation-pour-expedier-des-vehicules-blindes-en-dehors-des-etats-unis',
-    '/faqs/how-do-i-insure-my-armored-car': '/fr/faq/comment-assurer-mon-vehicule-blinde',
-    '/faqs/how-do-i-know-what-protection-level-i-need': '/fr/faq/comment-savoir-de-quel-niveau-de-protection-jai-besoin',
-    '/faqs/how-do-i-pay-for-a-vehicle-and-does-alpine-offer-financing': '/fr/faq/comment-puis-je-financer-lachat-dun-vehicule-et-alpine-propose-t-elle-des-solutions-de-financement',
-    '/faqs/how-does-a-warranty-work-on-the-vehicle-itself-and-the-armoring-parts': '/fr/faq/comment-fonctionne-la-garantie-sur-le-vehicule-lui-meme-et-sur-les-elements-de-blindage',
-    '/faqs/how-local-police-can-apply-for-federal-or-homeland-security-grants': '/fr/faq/comment-les-services-de-police-locaux-peuvent-ils-solliciter-des-subventions-federales-ou-de-la-securite-interieure',
-    '/faqs/how-long-does-it-take-to-have-a-vehicle-armored': '/fr/faq/combien-de-temps-faut-il-pour-faire-blinde-un-vehicule',
-    '/faqs/how-much-armored-weight-is-usually-added-to-these-vehicles': '/fr/faq/quel-est-le-poids-de-blindage-generalement-ajoute-a-ces-vehicules',
-    '/faqs/how-much-does-it-cost-to-get-an-armored-vehicle': '/fr/faq/combien-coute-lacquisition-dun-vehicule-blinde',
-    '/faqs/how-thick-is-bulletproof-glass': '/fr/faq/quelle-est-lepaisseur-dun-verre-pare-balles',
-    '/faqs/is-there-a-training-course-that-i-can-take-to-learn-to-operate-an-armored-car': '/fr/faq/existe-t-il-une-formation-que-je-pourrais-suivre-pour-apprendre-a-conduire-un-vehicule-blinde',
-    '/faqs/what-do-people-mean-by-armored-vehicles': '/fr/faq/que-veut-on-dire-exactement-par-vehicules-blindes',
-    '/faqs/why-do-people-need-armored-cars': '/fr/faq/pourquoi-les-gens-ont-ils-besoin-de-voitures-blindees',
 
     // Locations – Listing only (individual locations handled by regex)
     '/locations-we-serve': '/fr/regions-desservies',
@@ -657,10 +281,6 @@ const URL_MAPPINGS = {
     '/media': '/de/medien',
     '/media/videos': '/de/medien/videos',
     '/media/trade-shows': '/de/medien/fachmessen',
-
-    // Authors
-    '/author/laila-asbergs': '/de/autor/laila-asbergs',
-    '/author/dan-diana': '/de/autor/dan-diana',
 
     // Vehicles We Armor – Listing + Make Filters
     '/vehicles-we-armor': '/de/fahrzeuge-die-wir-panzern',
@@ -711,105 +331,6 @@ const URL_MAPPINGS = {
     '/vehicles-we-armor/type/armored-rental': '/de/fahrzeuge-die-wir-panzern/typ/gepanzerte-mietfahrzeuge',
     '/vehicles-we-armor/type/armored-vans-and-buses': '/de/fahrzeuge-die-wir-panzern/typ/gepanzerte-vans-und-busse',
 
-    // Vehicles We Armor – Individual Vehicles
-    '/vehicles-we-armor/armored-audi-a8': '/de/fahrzeuge-die-wir-panzern/gepanzerter-audi-a8',
-    '/vehicles-we-armor/armored-audi-q7': '/de/fahrzeuge-die-wir-panzern/gepanzerter-audi-q7',
-    '/vehicles-we-armor/armored-audi-q8': '/de/fahrzeuge-die-wir-panzern/gepanzerter-audi-q8',
-    '/vehicles-we-armor/armored-audi-s8': '/de/fahrzeuge-die-wir-panzern/gepanzerter-audi-s8',
-    '/vehicles-we-armor/armored-bentley-bentayga': '/de/fahrzeuge-die-wir-panzern/gepanzerter-bentley-bentayga',
-    '/vehicles-we-armor/armored-bentley-flying-spur': '/de/fahrzeuge-die-wir-panzern/gepanzerter-bentley-flying-spur',
-    '/vehicles-we-armor/armored-bmw-7-series': '/de/fahrzeuge-die-wir-panzern/gepanzerte-bmw-7er-reihe',
-    '/vehicles-we-armor/armored-bmw-i7': '/de/fahrzeuge-die-wir-panzern/gepanzerte-bmw-i7',
-    '/vehicles-we-armor/armored-bmw-x5': '/de/fahrzeuge-die-wir-panzern/gepanzerter-bmw-x5',
-    '/vehicles-we-armor/armored-bmw-x7': '/de/fahrzeuge-die-wir-panzern/gepanzerter-bmw-x7',
-    '/vehicles-we-armor/armored-bmw-xm': '/de/fahrzeuge-die-wir-panzern/gepanzertes-bmw-xm',
-    '/vehicles-we-armor/armored-bulldog-swat-truck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-bulldog-swat-lkw',
-    '/vehicles-we-armor/armored-cadillac-escalade': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cadillac-escalade',
-    '/vehicles-we-armor/armored-cadillac-escalade-esv': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cadillac-escalade-esv',
-    '/vehicles-we-armor/armored-cadillac-escalade-iq': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cadillac-escalade-iq',
-    '/vehicles-we-armor/armored-cadillac-escalade-v': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cadillac-escalade-v',
-    '/vehicles-we-armor/armored-chevrolet-silverado-1500': '/de/fahrzeuge-die-wir-panzern/gepanzerter-chevrolet-silverado-1500',
-    '/vehicles-we-armor/armored-chevrolet-silverado-3500': '/de/fahrzeuge-die-wir-panzern/gepanzerter-chevrolet-silverado-3500',
-    '/vehicles-we-armor/armored-chevrolet-suburban': '/de/fahrzeuge-die-wir-panzern/gepanzerter-chevrolet-suburban',
-    '/vehicles-we-armor/armored-chevrolet-tahoe': '/de/fahrzeuge-die-wir-panzern/gepanzerter-chevrolet-tahoe',
-    '/vehicles-we-armor/armored-chevy-express-cit-van': '/de/fahrzeuge-die-wir-panzern/gepanzerter-chevy-express-cit-van',
-    '/vehicles-we-armor/armored-condor-tactical-suv': '/de/fahrzeuge-die-wir-panzern/gepanzerter-condor-tactical-suv',
-    '/vehicles-we-armor/armored-cuda-apc-swat': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cuda-apc-swat',
-    '/vehicles-we-armor/armored-cyclone': '/de/fahrzeuge-die-wir-panzern/gepanzerter-cyclone-pickup',
-    '/vehicles-we-armor/armored-ford-expedition': '/de/fahrzeuge-die-wir-panzern/panzer-ford-expedition',
-    '/vehicles-we-armor/armored-ford-explorer': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ford-explorer',
-    '/vehicles-we-armor/armored-ford-explorer-interceptor-ppv': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ford-explorer-interceptor-ppv',
-    '/vehicles-we-armor/armored-ford-f-150': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ford-f-150',
-    '/vehicles-we-armor/armored-ford-f-350': '/de/fahrzeuge-die-wir-panzern/gepanzerte-ford-f-350',
-    '/vehicles-we-armor/armored-ford-f-350-cit-truck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ford-f-350-cit-lkw',
-    '/vehicles-we-armor/armored-ford-transit-cit': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ford-transit-cit',
-    '/vehicles-we-armor/armored-genesis-g90': '/de/fahrzeuge-die-wir-panzern/gepanzerter-genesis-g90',
-    '/vehicles-we-armor/armored-genesis-gv-80': '/de/fahrzeuge-die-wir-panzern/gepanzerter-genesis-gv-80',
-    '/vehicles-we-armor/armored-gmc-savana-cit-van': '/de/fahrzeuge-die-wir-panzern/gmc-savana-cit-van-gepanzert',
-    '/vehicles-we-armor/armored-gmc-sierra-1500': '/de/fahrzeuge-die-wir-panzern/gepanzerter-gmc-sierra-1500',
-    '/vehicles-we-armor/armored-gmc-yukon': '/de/fahrzeuge-die-wir-panzern/gepanzerter-gmc-yukon',
-    '/vehicles-we-armor/armored-gmc-yukon-xl': '/de/fahrzeuge-die-wir-panzern/gepanzerter-gmc-yukon-xl',
-    '/vehicles-we-armor/armored-grand-wagoneer': '/de/fahrzeuge-die-wir-panzern/gepanzerter-jeep-grand-wagoneer',
-    '/vehicles-we-armor/armored-honda-odyssey': '/de/fahrzeuge-die-wir-panzern/gepanzerte-honda-odyssey',
-    '/vehicles-we-armor/armored-hummer-ev-suv': '/de/fahrzeuge-die-wir-panzern/gepanzerter-hummer-ev-suv',
-    '/vehicles-we-armor/armored-ineos-grenadier': '/de/fahrzeuge-die-wir-panzern/gepanzerter-ineos-grenadier',
-    '/vehicles-we-armor/armored-infiniti-qx-80': '/de/fahrzeuge-die-wir-panzern/gepanzerter-infiniti-qx-80',
-    '/vehicles-we-armor/armored-international-mv-series-cit-truck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-international-mv-serie-cit-lkw',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee': '/de/fahrzeuge-die-wir-panzern/gepanzerter-jeep-grand-cherokee',
-    '/vehicles-we-armor/armored-jeep-grand-cherokee-l': '/de/fahrzeuge-die-wir-panzern/gepanzerter-jeep-grand-cherokee-l',
-    '/vehicles-we-armor/armored-lamborghini-urus': '/de/fahrzeuge-die-wir-panzern/gepanzerter-lamborghini-urus',
-    '/vehicles-we-armor/armored-land-rover-defender-110': '/de/fahrzeuge-die-wir-panzern/gepanzerter-land-rover-defender-110',
-    '/vehicles-we-armor/armored-lexus-ls500': '/de/fahrzeuge-die-wir-panzern/gepanzerter-lexus-ls500',
-    '/vehicles-we-armor/armored-lexus-lx': '/de/fahrzeuge-die-wir-panzern/gepanzerter-lexus-lx',
-    '/vehicles-we-armor/armored-lincoln-aviator': '/de/fahrzeuge-die-wir-panzern/gepanzerter-lincoln-aviator',
-    '/vehicles-we-armor/armored-lincoln-navigator': '/de/fahrzeuge-die-wir-panzern/gepanzerter-lincoln-navigator',
-    '/vehicles-we-armor/armored-mastiff-50-cal-truck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mastiff-50-kaliber-lkw',
-    '/vehicles-we-armor/armored-mercedes-benz-g-class': '/de/fahrzeuge-die-wir-panzern/gepanzerte-mercedes-benz-g-klasse',
-    '/vehicles-we-armor/armored-mercedes-benz-g580-ev': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mercedes-benz-g580-ev',
-    '/vehicles-we-armor/armored-mercedes-benz-gle': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mercedes-benz-gle',
-    '/vehicles-we-armor/armored-mercedes-benz-gls': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mercedes-benz-gls',
-    '/vehicles-we-armor/armored-mercedes-benz-s580-s-class': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mercedes-benz-s580-der-s-klasse',
-    '/vehicles-we-armor/armored-mercedes-maybach-gls': '/de/fahrzeuge-die-wir-panzern/gepanzerter-mercedes-maybach-gls',
-    '/vehicles-we-armor/armored-mercedes-maybach-s-class': '/de/fahrzeuge-die-wir-panzern/gepanzerte-mercedes-maybach-s-klasse',
-    '/vehicles-we-armor/armored-nissan-patrol': '/de/fahrzeuge-die-wir-panzern/gepanzerter-nissan-patrol',
-    '/vehicles-we-armor/armored-omicron-ambulance': '/de/fahrzeuge-die-wir-panzern/gepanzerte-omicron-krankenwagen',
-    '/vehicles-we-armor/armored-pit-bull-vx': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pitbull-vx',
-    '/vehicles-we-armor/armored-pit-bull-vx-50-cal': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pitbull-vx-50-kaliber',
-    '/vehicles-we-armor/armored-pit-bull-vxt': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pitbull-vxt',
-    '/vehicles-we-armor/armored-pit-bull-vxt-50-cal': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pitbull-vxt-50-kaliber',
-    '/vehicles-we-armor/armored-pointer-mobile-command': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pointer-mobiler-kommandowagen',
-    '/vehicles-we-armor/armored-pointer-swat-van-sprinter': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pointer-swat-transporter-sprinter',
-    '/vehicles-we-armor/armored-pointer-swat-van-transit': '/de/fahrzeuge-die-wir-panzern/gepanzerter-pointer-swat-transporter',
-    '/vehicles-we-armor/armored-range-rover': '/de/fahrzeuge-die-wir-panzern/gepanzerter-range-rover',
-    '/vehicles-we-armor/armored-range-rover-sport': '/de/fahrzeuge-die-wir-panzern/gepanzerter-range-rover-sport',
-    '/vehicles-we-armor/armored-riot-control-tactical-swat-apc-truck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-recoleta-rct-4-wasserwerfer',
-    '/vehicles-we-armor/armored-rivian-r1s': '/de/fahrzeuge-die-wir-panzern/gepanzerte-rivian-r1s',
-    '/vehicles-we-armor/armored-rivian-r1t': '/de/fahrzeuge-die-wir-panzern/gepanzertes-rivian-r1t',
-    '/vehicles-we-armor/armored-rolls-royce-cullinan': '/de/fahrzeuge-die-wir-panzern/gepanzerter-rolls-royce-cullinan',
-    '/vehicles-we-armor/armored-rolls-royce-ghost': '/de/fahrzeuge-die-wir-panzern/gepanzerter-rolls-royce-ghost',
-    '/vehicles-we-armor/armored-rolls-royce-phantom': '/de/fahrzeuge-die-wir-panzern/gepanzerter-rolls-royce-phantom',
-    '/vehicles-we-armor/armored-tesla-cybertruck': '/de/fahrzeuge-die-wir-panzern/gepanzerter-tesla-cybertruck',
-    '/vehicles-we-armor/armored-tesla-model-s': '/de/fahrzeuge-die-wir-panzern/gepanzertes-tesla-model-s',
-    '/vehicles-we-armor/armored-tesla-model-y': '/de/fahrzeuge-die-wir-panzern/gepanzertes-tesla-model-y',
-    '/vehicles-we-armor/armored-toyota-4-runner': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-4-runner',
-    '/vehicles-we-armor/armored-toyota-ambulance': '/de/fahrzeuge-die-wir-panzern/gepanzerte-toyota-krankenwagen',
-    '/vehicles-we-armor/armored-toyota-camry': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-camry',
-    '/vehicles-we-armor/armored-toyota-coaster': '/de/fahrzeuge-die-wir-panzern/gepanzertes-toyota-coaster',
-    '/vehicles-we-armor/armored-toyota-fortuner': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-fortuner',
-    '/vehicles-we-armor/armored-toyota-hiace': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-hiace',
-    '/vehicles-we-armor/armored-toyota-hilux': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-hilux',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-300': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-land-cruiser-300',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-76': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-land-cruiser-76',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-78': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-land-cruiser-78',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-79': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-land-cruiser-79',
-    '/vehicles-we-armor/armored-toyota-land-cruiser-us': '/de/fahrzeuge-die-wir-panzern/gepanzerter-toyota-land-cruiser-us',
-    '/vehicles-we-armor/armored-toyota-prado': '/de/fahrzeuge-die-wir-panzern/gepanzertes-toyota-prado',
-    '/vehicles-we-armor/armored-toyota-sequoia': '/de/fahrzeuge-die-wir-panzern/gepanzertes-toyota-sequoia',
-    '/vehicles-we-armor/armored-toyota-tacoma': '/de/fahrzeuge-die-wir-panzern/gepanzertes-toyota-tacoma',
-    '/vehicles-we-armor/armored-toyota-tundra': '/de/fahrzeuge-die-wir-panzern/gepanzertes-toyota-tundra',
-    '/vehicles-we-armor/armored-typhoon': '/de/fahrzeuge-die-wir-panzern/gepanzerter-taifun',
-    '/vehicles-we-armor/armored-volkswagen-atlas': '/de/fahrzeuge-die-wir-panzern/gepanzerter-volkswagen-atlas',
-
     // Available Now – Listing
     '/armored-vehicles-for-sale': '/de/gepanzerte-fahrzeuge-kaufen',
 
@@ -826,115 +347,138 @@ const URL_MAPPINGS = {
     '/available-now/type/armored-rental': '/de/sofort-verfuegbar/typ/gepanzerte-mietfahrzeuge',
     '/available-now/type/armored-vans-and-buses': '/de/sofort-verfuegbar/typ/gepanzerte-vans-und-busse',
 
-    // Available Now – Individual Vehicles
-    '/available-now/armored-cadillac-escalade-esv-4wd-3601': '/de/sofort-verfuegbar/gepanzerter-cadillac-escalade-esv-allrad-3601',
-    '/available-now/armored-chevrolet-suburban-high-country-2562': '/de/sofort-verfuegbar/armored-chevrolet-suburban-high-country-2562',
-    '/available-now/armored-condor-6300': '/de/sofort-verfuegbar/gepanzerter-condor-6300',
-    '/available-now/armored-ford-f-350-lariat-0101': '/de/sofort-verfuegbar/armored-ford-f-350-lariat-0101',
-    '/available-now/armored-ford-f-350-lariat-3964': '/de/sofort-verfuegbar/gepanzerter-ford-f-350-lariat-3964',
-    '/available-now/armored-gmc-yukon-denali-xl-3329': '/de/sofort-verfuegbar/gepanzerter-gmc-yukon-denali-xl-3329',
-    '/available-now/armored-mercedes-benz-g63-amg-6773': '/de/sofort-verfuegbar/gepanzerter-mercedes-benz-g63-amg-6773',
-    '/available-now/armored-mercedes-benz-s580-5179': '/de/sofort-verfuegbar/gepanzerter-mercedes-benz-s580-5179',
-    '/available-now/armored-mercedes-benz-s560-5805': '/de/sofort-verfuegbar/gepanzerter-mercedes-benz-s560-5805',
-    '/available-now/armored-mercedes-benz-s580-8905bach': '/de/sofort-verfuegbar/gepanzerter-mercedes-benz-s580-8905bach',
-    '/available-now/armored-mercedes-benz-s580-maybach-7643': '/de/sofort-verfuegbar/armored-mercedes-benz-s580-maybach-7643',
-    '/available-now/armored-pointer-van-1600': '/de/sofort-verfuegbar/armored-pointer-van-1600',
-    '/available-now/armored-range-rover-autobiography-lwb-0058': '/de/sofort-verfuegbar/gepanzerter-range-rover-autobiography-lwb-0058',
-    '/available-now/armored-swat-truck-pit-bull-vx-2558': '/de/sofort-verfuegbar/armored-swat-truck-pit-bull-vx-2558',
-    '/available-now/armored-swat-truck-pit-bull-vx-4370': '/de/sofort-verfuegbar/armored-swat-truck-pit-bull-vx-4370',
-    '/available-now/armored-toyota-land-cruiser-300-1723': '/de/sofort-verfuegbar/gepanzerter-toyota-land-cruiser-300-1723',
-    '/available-now/armored-toyota-land-cruiser-300-5978': '/de/sofort-verfuegbar/gepanzerter-toyota-land-cruiser-300-5978',
-    '/available-now/tactical-armored-apc-cuda-5017': '/de/sofort-verfuegbar/taktischer-gepanzerter-mannschaftstransporter-cuda-5017',
-
     // Rental Vehicles
     '/rental-vehicles': '/de/mietfahrzeuge',
-    '/rental-vehicles/armored-range-rover-autobiography-lwb-0058': '/de/mietfahrzeuge/gepanzerter-range-rover-autobiography-lwb-0058',
 
     // Blog
     '/blog': '/de/blog',
-    '/blog/3-reasons-to-consider-purchasing-an-armored-vehicle': '/de/blog/3-grunde-die-fur-den-kauf-eines-gepanzerten-fahrzeugs-sprechen',
-    '/blog/alpine-armoring-pit-bull': '/de/blog/alpine-armoring-pitbull',
-    '/blog/armored-vehicles-3-steps-to-help-you-find-the-right-one': '/de/blog/panzerfahrzeuge-3-schritte-die-ihnen-helfen-das-richtige-modell-zu-finden',
-    '/blog/bridging-the-gap-between-tactical-requirements-and-luxury-expectations': '/de/blog/die-lucke-zwischen-taktischen-anforderungen-und-luxusvorstellungen-schliessen',
-    '/blog/bulletproof-mercedes-amg-g63': '/de/blog/kugelsicherer-mercedes-amg-g63',
-    '/blog/how-armored-vehicles-provide-peace-of-mind-for-families': '/de/blog/wie-gepanzerte-fahrzeuge-familien-ein-gefuhl-der-sicherheit-vermitteln',
-    '/blog/how-bulletproof-glass-works': '/de/blog/wie-funktioniert-kugelsicheres-glas',
-    '/blog/how-run-flat-tires-keep-you-moving-in-a-crisis': '/de/blog/wie-run-flat-reifen-sie-in-einer-notsituation-weiterfahren-lassen',
-    '/blog/top-10-bulletproof-cars-the-most-desired-armored-vehicles-in-the-world': '/de/blog/die-10-besten-kugelsicheren-autos-die-begehrtesten-gepanzerten-fahrzeuge-der-welt',
-    '/blog/top-security-measures': '/de/blog/hochste-sicherheitsmassnahmen',
-    '/blog/understanding-armor-levels-in-vehicles-nij-cen-and-vpam-standards-explained': '/de/blog/die-schutzklassen-von-fahrzeugen-verstehen-erlauterung-der-nij-cen-und-vpam-normen',
-    '/blog/what-makes-an-armored-car-more-secure-than-other-cars': '/de/blog/was-macht-einen-gepanzerten-wagen-sicherer-als-andere-autos',
-    '/blog/what-you-should-know-about-armored-cars': '/de/blog/was-sie-uber-geldtransporter-wissen-sollten',
-    '/blog/why-the-ultra-wealthy-choose-custom-armored-vehicles': '/de/blog/warum-sich-die-superreichen-fur-massgefertigte-gepanzerte-fahrzeuge-entscheiden',
-    '/blog/how-much-does-an-armored-vehicle-cost': '/de/blog/wie-viel-kostet-ein-gepanzertes-fahrzeug',
-    '/blog/armored-electric-vehicles-guide': '/de/blog/leitfaden-zu-gepanzerten-elektrofahrzeugen',
-    '/blog/armored-cars-for-professional-athletes': '/de/blog/panzerfahrzeuge-fur-profisportler',
 
     // News
     '/news': '/de/neuigkeiten',
-    '/news/alpine-armoring-featured-autoevolution': '/de/neuigkeiten/alpine-armoring-im-fokus-autoevolution',
-    '/news/alpine-armoring-featured-in-car-and-driver-magazine': '/de/neuigkeiten/alpine-armoring-im-magazin-car-and-driver-vorgestellt',
-    '/news/alpine-armoring-featured-in-motortrend': '/de/neuigkeiten/alpine-armoring-vorgestellt-in-motor-trend',
-    '/news/alpine-armoring-featured-on-the-drive-com': '/de/neuigkeiten/alpine-armoring-im-fokus-auf-the-drive-com',
-    '/news/alpine-armoring-mastiff-featured-on-hot-cars-com': '/de/neuigkeiten/alpine-armoring-mastiff-vorgestellt-auf-hot-carscom',
-    '/news/alpine-ceo-featured-in-cbs-money-watch-article': '/de/neuigkeiten/alpine-ceo-in-einem-artikel-von-cbs-money-watch-vorgestellt',
-    '/news/alpine-donates-pit-bull-vx-to-tunisia': '/de/neuigkeiten/alpine-spendet-einen-pitbull-vx-an-tunesien',
-    '/news/alpine-featured-on-hot-cars-com': '/de/neuigkeiten/alpine-vorgestellt-auf-hot-carscom',
-    '/news/alpine-pit-bull-featured-in-car-and-driver': '/de/neuigkeiten/alpine-pitbull-vorgestellt-in-car-and-driver',
-    '/news/armored-rolls-royce-cullinan': '/de/neuigkeiten/gepanzerter-rolls-royce-cullinan',
-    '/news/armored-tesla-model-s-withstands-live-fire-ballistic-testing': '/de/neuigkeiten/gepanzertes-tesla-model-s-halt-ballistischen-tests-mit-scharfer-munition-stand',
-    '/news/iacp-press-release': '/de/neuigkeiten/iacp-pressemitteilung',
-    '/news/introducing-mastiff': '/de/neuigkeiten/vorstellung-des-mastiffs',
-    '/news/motor-trend-highlights-alpine-armoring': '/de/neuigkeiten/motor-trend-highlights-alpine-armoring',
-    '/news/next-gen-pitbull-vxt-press-release': '/de/neuigkeiten/next-gen-pitbull-vxt-pressemitteilung',
-    '/news/pitbull-autoevolution-feature': '/de/neuigkeiten/pitbull-autoevolution-feature',
-    '/news/richmond-police-department-unveils-pit-bull-vx': '/de/neuigkeiten/richmonder-polizeibehorde-stellt-pitbull-vx-vor',
-    '/news/roswell-pds-newest-addition-alpine-armoring-pit-bull-vx': '/de/neuigkeiten/roswell-pds-neuester-zuwachs-alpine-armoring-pit-bull-vx',
-    '/news/typhoon-pressrelease': '/de/neuigkeiten/taifun-pressemitteilung',
 
-    // FAQs – Categories
     '/faqs': '/de/faq',
-    '/faqs/product-information': '/de/faq/produktinformationen',
-    '/faqs/safety-and-security': '/de/faq/sicherheit-und-schutz',
-    '/faqs/purchasing-and-ordering': '/de/faq/einkauf-und-bestellung',
-    '/faqs/customization': '/de/faq/anpassung',
-    '/faqs/ballistic-protection': '/de/faq/kugelsicherheit',
-    '/faqs/maintenance-and-support': '/de/faq/wartung-und-support',
-
-    // FAQs – Individual Articles
-    '/faqs/are-the-suspension-and-brakes-upgraded-to-allow-for-the-extra-weight': '/de/faq/wurden-die-federung-und-die-bremsen-verstarkt-um-das-zusatzliche-gewicht-aufzunehmen',
-    '/faqs/can-civilians-buy-armored-vehicles-in-the-usa': '/de/faq/konnen-zivilisten-in-den-usa-gepanzerte-fahrzeuge-kaufen',
-    '/faqs/can-i-bulletproof-any-vehicle': '/de/faq/kann-ich-jedes-fahrzeug-kugelsicher-machen',
-    '/faqs/can-i-just-add-bulletproof-glass-to-my-vehicle': '/de/faq/kann-ich-einfach-kugelsicheres-glas-in-mein-fahrzeug-einbauen',
-    '/faqs/can-i-send-you-my-vehicle-to-armor': '/de/faq/kann-ich-mein-fahrzeug-zur-panzerung-an-sie-schicken',
-    '/faqs/do-i-need-a-special-license-to-drive-an-armored-car-in-the-united-states': '/de/faq/brauche-ich-in-den-vereinigten-staaten-einen-speziellen-fuhrerschein-um-einen-gepanzerten-wagen-zu-fahren',
-    '/faqs/do-i-need-an-export-license-to-ship-armored-vehicles-outside-of-the-united-states': '/de/faq/benotige-ich-eine-ausfuhrgenehmigung-um-gepanzerte-fahrzeuge-ausserhalb-der-vereinigten-staaten-zu-versenden',
-    '/faqs/how-do-i-insure-my-armored-car': '/de/faq/wie-versichere-ich-meinen-geldtransporter',
-    '/faqs/how-do-i-know-what-protection-level-i-need': '/de/faq/wie-finde-ich-heraus-welche-schutzstufe-ich-benotige',
-    '/faqs/how-do-i-pay-for-a-vehicle-and-does-alpine-offer-financing': '/de/faq/wie-bezahle-ich-ein-fahrzeug-und-bietet-alpine-eine-finanzierung-an',
-    '/faqs/how-does-a-warranty-work-on-the-vehicle-itself-and-the-armoring-parts': '/de/faq/wie-funktioniert-die-garantie-fur-das-fahrzeug-selbst-und-die-panzerungsteile',
-    '/faqs/how-local-police-can-apply-for-federal-or-homeland-security-grants': '/de/faq/wie-die-ortliche-polizei-fordermittel-des-bundes-oder-des-ministeriums-fur-innere-sicherheit-beantragen-kann',
-    '/faqs/how-long-does-it-take-to-have-a-vehicle-armored': '/de/faq/wie-lange-dauert-es-ein-fahrzeug-panzern-zu-lassen',
-    '/faqs/how-much-armored-weight-is-usually-added-to-these-vehicles': '/de/faq/wie-viel-gewicht-wird-diesen-fahrzeugen-in-der-regel-durch-die-panzerung-hinzugefugt',
-    '/faqs/how-much-does-it-cost-to-get-an-armored-vehicle': '/de/faq/wie-viel-kostet-es-ein-gepanzertes-fahrzeug-zu-erwerben',
-    '/faqs/how-thick-is-bulletproof-glass': '/de/faq/wie-dick-ist-panzerglas',
-    '/faqs/is-there-a-training-course-that-i-can-take-to-learn-to-operate-an-armored-car': '/de/faq/gibt-es-einen-lehrgang-den-ich-besuchen-kann-um-den-umgang-mit-einem-gepanzerten-geldtransporter-zu-erlernen',
-    '/faqs/what-do-people-mean-by-armored-vehicles': '/de/faq/was-versteht-man-unter-gepanzerten-fahrzeugen',
-    '/faqs/why-do-people-need-armored-cars': '/de/faq/warum-brauchen-menschen-gepanzerte-fahrzeuge',
 
     // Locations – Listing only (individual locations handled by regex)
     '/locations-we-serve': '/de/regionen-die-wir-bedienen',
   },
 };
 
-function fixMarkdownLinks(text, locale) {
-  if (!text || typeof text !== 'string') return text;
+// Detail pages whose slug is localized per entry, so the localized URL can only be
+// resolved from the DB. Bases mirror routes.js in the frontend.
+const SLUG_ROUTES = [
+  {
+    uids: ['api::knowledge-base.knowledge-base', 'api::knowledge-base-category.knowledge-base-category'],
+    bases: { en: '/faqs', es: '/preguntas-frecuentes', fr: '/faq', de: '/faq' },
+  },
+  {
+    uids: ['api::blog.blog'],
+    bases: { en: '/news', es: '/noticias', fr: '/actualites', de: '/neuigkeiten' },
+  },
+  {
+    uids: ['api::blog-evergreen.blog-evergreen'],
+    bases: { en: '/blog', es: '/blog', fr: '/blog', de: '/blog' },
+  },
+  {
+    uids: ['api::vehicles-we-armor.vehicles-we-armor'],
+    bases: { en: '/vehicles-we-armor', es: '/vehiculos-que-blindamos', fr: '/vehicules-que-nous-blindons', de: '/fahrzeuge-die-wir-panzern' },
+  },
+  {
+    uids: ['api::inventory.inventory'],
+    bases: { en: '/available-now', es: '/disponible-ahora', fr: '/disponible-maintenant', de: '/sofort-verfuegbar' },
+  },
+  {
+    uids: ['api::inventory.inventory'],
+    bases: { en: '/rental-vehicles', es: '/vehiculos-de-renta', fr: '/vehicules-de-location', de: '/mietfahrzeuge' },
+  },
+  {
+    uids: ['api::author.author'],
+    bases: { en: '/author', es: '/autora', fr: '/auteur', de: '/autor' },
+  },
+  {
+    uids: ['api::career.career'],
+    bases: { en: '/careers', es: '/carreras', fr: '/carrieres', de: '/karriere' },
+  },
+];
 
-  // Fix the bracket issue: [text](</url>) -> [text](/url)
-  let fixedText = text.replace(/\]\(<([^>]+)>\)/g, ']($1)');
+// Reason: a single save fires the lifecycle once per locale, and the backfill
+// script processes hundreds of entries — cache briefly instead of re-querying each time.
+const SLUG_CACHE_TTL_MS = 60 * 1000;
+const slugMappingCache = new Map();
 
-  const mappings = URL_MAPPINGS[locale];
-  if (!mappings) return fixedText;
+// Builds { '/faqs/<en-slug>': '/es/preguntas-frecuentes/<es-slug>', ... } from the DB.
+// Also maps already-broken '/es/preguntas-frecuentes/<en-slug>' links so the backfill
+// can repair content translated before this existed.
+// Entries without a translation in `locale` are left out on purpose: the EN link
+// still works, and a later backfill run can translate it once the translation exists.
+const buildSlugMappings = async (strapi, locale) => {
+  const mappings = {};
+
+  // Reason: inventory backs two routes — query each content type once per build.
+  const entriesByUid = new Map();
+  const fetchEntries = async (uid) => {
+    if (!entriesByUid.has(uid)) {
+      // Reason: db.query returns drafts too; linking to an unpublished translation
+      // would 404, so those are treated as untranslated and keep the EN link.
+      const hasDrafts = strapi.contentTypes[uid].options?.draftAndPublish === true;
+      const entries = await strapi.db.query(uid).findMany({
+        where: { locale: 'en' },
+        select: ['slug'],
+        populate: { localizations: { select: ['slug', 'locale', ...(hasDrafts ? ['publishedAt'] : [])] } },
+      });
+      entriesByUid.set(uid, { entries, hasDrafts });
+    }
+    return entriesByUid.get(uid);
+  };
+
+  for (const { uids, bases } of SLUG_ROUTES) {
+    const localeBase = `/${locale}${bases[locale]}`;
+
+    const pairs = [];
+    for (const uid of uids) {
+      if (!strapi.contentTypes[uid]) continue;
+      const { entries, hasDrafts } = await fetchEntries(uid);
+      for (const { slug, localizations } of entries) {
+        if (!slug) continue;
+        const localized = localizations
+          ?.find(l => l.locale === locale && (!hasDrafts || l.publishedAt))?.slug;
+        pairs.push({ enSlug: slug, localizedSlug: localized });
+      }
+    }
+
+    const validLocalizedSlugs = new Set(pairs.map(p => p.localizedSlug).filter(Boolean));
+    for (const { enSlug, localizedSlug } of pairs) {
+      if (!localizedSlug) continue;
+      mappings[`${bases.en}/${enSlug}`] = `${localeBase}/${localizedSlug}`;
+      if (enSlug !== localizedSlug && !validLocalizedSlugs.has(enSlug)) {
+        mappings[`${localeBase}/${enSlug}`] = `${localeBase}/${localizedSlug}`;
+      }
+    }
+  }
+
+  return mappings;
+};
+
+const getUrlMappings = async (strapi, locale) => {
+  if (!URL_MAPPINGS[locale]) return undefined;
+
+  const cached = slugMappingCache.get(locale);
+  if (cached && Date.now() - cached.at < SLUG_CACHE_TTL_MS) return cached.promise;
+
+  // Reason: caching the promise (not the result) lets hooks that fire at the same
+  // time for one locale share a single DB build instead of each running their own.
+  const promise = buildSlugMappings(strapi, locale)
+    .then(slugMappings => ({ ...URL_MAPPINGS[locale], ...slugMappings }));
+  slugMappingCache.set(locale, { at: Date.now(), promise });
+  promise.catch(() => slugMappingCache.delete(locale));
+  return promise;
+};
+
+// Reason: with DB slugs the key set runs into the thousands; compiling it per string
+// field was the main cost. Keyed by the mappings object, so a cache refresh drops it.
+const combinedRegexCache = new WeakMap();
+
+const getCombinedRegex = (mappings) => {
+  if (combinedRegexCache.has(mappings)) return combinedRegexCache.get(mappings);
 
   // Build a single regex that handles markdown links and standalone URLs in one pass.
   // Longest URLs first so longer paths aren't partially matched by shorter ones.
@@ -949,12 +493,29 @@ function fixMarkdownLinks(text, locale) {
   // Reason: negative lookbehind (?<!\w) on the standalone alternative prevents
   // matching source URLs as substrings inside already-translated URLs.
   // E.g. "/contact" won't match inside "/es/contacto" because "s" precedes it.
+  // Reason: the lookahead stops a listing key from matching the start of a longer
+  // path: "/faqs" inside "/faqs/<unmapped-slug>" would otherwise become
+  // "/es/preguntas-frecuentes/<unmapped-slug>" — a half-translated, broken URL.
+  // Reason: "/" and "." in the lookbehind keep external hosts intact,
+  // e.g. "https://news.un.org" must not become "https://es/noticias.un.org".
   const combinedRegex = new RegExp(
-    `(\\[[^\\]]+\\]\\()(${urlPattern})(\\))|((?<!\\w)(?:${urlPattern}))`,
+    `(\\[[^\\]]+\\]\\()(${urlPattern})(\\))|((?<![\\w/.])(?:${urlPattern})(?![\\w/-]))`,
     'g'
   );
+  combinedRegexCache.set(mappings, combinedRegex);
+  return combinedRegex;
+};
 
-  fixedText = fixedText.replace(combinedRegex, (match, linkPrefix, linkUrl, linkSuffix, standaloneUrl) => {
+function fixMarkdownLinks(text, locale, mappings) {
+  if (!text || typeof text !== 'string') return text;
+
+  // Fix the bracket issue: [text](</url>) -> [text](/url)
+  let fixedText = text.replace(/\]\(<([^>]+)>\)/g, ']($1)');
+
+  // Every pattern below starts with "/", so most fields (titles, enums) skip the scan.
+  if (!mappings || !fixedText.includes('/')) return fixedText;
+
+  fixedText = fixedText.replace(getCombinedRegex(mappings), (match, linkPrefix, linkUrl, linkSuffix, standaloneUrl) => {
     if (linkPrefix) {
       // Markdown link – translate only the URL portion
       return `${linkPrefix}${mappings[linkUrl] || linkUrl}${linkSuffix}`;
@@ -991,23 +552,22 @@ function fixMarkdownLinks(text, locale) {
 // provided, walk both trees in parallel: if the EN field value is an exact key in
 // URL_MAPPINGS, replace the ES value with the correct mapped URL regardless of what
 // DeepL wrote. For richtext with embedded links, fall back to fixMarkdownLinks.
-function processContent(content, locale, enContent = undefined) {
+function processContent(content, locale, enContent = undefined, mappings) {
   if (!content) return content;
 
   if (typeof content === 'string') {
-    const mappings = URL_MAPPINGS[locale];
     if (mappings && typeof enContent === 'string' && mappings[enContent]) {
       return mappings[enContent];
     }
-    return fixMarkdownLinks(content, locale);
+    return fixMarkdownLinks(content, locale, mappings);
   }
 
   if (Array.isArray(content)) {
     // Zip with EN array if lengths match so dynamic zone components align by index
     if (Array.isArray(enContent) && enContent.length === content.length) {
-      return content.map((item, i) => processContent(item, locale, enContent[i]));
+      return content.map((item, i) => processContent(item, locale, enContent[i], mappings));
     }
-    return content.map(item => processContent(item, locale));
+    return content.map(item => processContent(item, locale, undefined, mappings));
   }
 
   if (typeof content === 'object') {
@@ -1016,7 +576,7 @@ function processContent(content, locale, enContent = undefined) {
       if (SKIP_FIELDS.has(key) || key.endsWith('_id') || key.endsWith('Id') || key === '__component') {
         processed[key] = value;
       } else {
-        processed[key] = processContent(value, locale, enContent?.[key]);
+        processed[key] = processContent(value, locale, enContent?.[key], mappings);
       }
     }
     return processed;
@@ -1062,7 +622,8 @@ const fixEntryLinks = async (strapi, contentType, id, locale, { dryRun = false }
       });
     }
 
-    const processedData = processContent(fullEntry, locale, enEntry || undefined);
+    const mappings = await getUrlMappings(strapi, locale);
+    const processedData = processContent(fullEntry, locale, enEntry || undefined, mappings);
 
     // Build update payload with only changed fields
     // Reason: relations/media are populated with the related entries' own text, so
