@@ -4376,7 +4376,7 @@ export interface ApiEmailEmail extends Schema.CollectionType {
     country: Attribute.String;
     message: Attribute.Text;
     date: Attribute.DateTime;
-    route: Attribute.String;
+    route: Attribute.Text;
     state: Attribute.String;
     hear: Attribute.String;
     vehicleType: Attribute.String;

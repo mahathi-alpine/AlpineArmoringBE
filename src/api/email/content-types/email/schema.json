@@ -43,7 +43,7 @@
       "type": "datetime"
     },
     "route": {
-      "type": "string"
+      "type": "text"
     },
     "state": {
       "type": "string"
