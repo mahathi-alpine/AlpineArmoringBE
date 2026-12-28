@@ -68,6 +68,37 @@ function honeypotTripped(data) {
   );
 }
 
+// Reason: route is usually the full page URL (often with long gclid/gbraid/utm params),
+// but the mobile app sends labels like "Mobile App - Vehicle Inquiry - armored-…" and
+// older site builds sent relative paths. Both carry lead context sales needs, so:
+// - absolute http(s) URL → normalized href; WHATWG serialization percent-encodes " < >
+//   in path, query and fragment, so it can't break out of href="..."
+// - any other absolute scheme (javascript:, data:, mailto:…) → ''
+// - non-URL text → kept as plain text (escaped and never linked in the email),
+//   unless it contains < or >, then ''
+// Never throws, so a bad route can't cost the lead.
+const normalizeRoute = (value) => {
+  if (typeof value !== 'string') return { value: '', isUrl: false };
+  const trimmed = value.trim();
+  let url;
+  try {
+    url = new URL(trimmed);
+  } catch {
+    return { value: /[<>]/.test(trimmed) ? '' : trimmed, isUrl: false };
+  }
+  return url.protocol === 'http:' || url.protocol === 'https:'
+    ? { value: url.href, isUrl: true }
+    : { value: '', isUrl: false };
+};
+
+const escapeHtml = (text) =>
+  String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
 module.exports = createCoreController('api::email.email', ({ strapi }) => ({
   async create(ctx) {
     const { data } = ctx.request.body || {};
@@ -118,8 +149,10 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
     // like "car < $50000 > budget" isn't rejected; dangerousPattern still applies to it.
     const dangerousPattern = /<\s*\/?\s*(?:script|iframe|object|embed|a|img|svg|link|style|form|input|base|meta)\b|javascript:|on\w+\s*=/i;
     const anyTagPattern = /<\s*\/?\s*[a-z][^>]*>/i;
+    // route is validated separately below: legit tracking params like utm_content= would
+    // otherwise trip the on\w+= check and drop the lead with a 400.
     const hasInjection = Object.entries(data).some(([key, value]) => {
-      if (typeof value !== 'string') return false;
+      if (key === 'route' || typeof value !== 'string') return false;
       if (dangerousPattern.test(value)) return true;
       return key !== 'message' && anyTagPattern.test(value);
     });
@@ -127,7 +160,21 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
       return ctx.badRequest('Invalid input');
     }
 
-    const emailData = await super.create(ctx);
+    // super.create reads ctx.request.body.data, so the normalized value is what gets stored
+    let routeIsUrl = false;
+    if (data.route !== undefined && data.route !== null) {
+      const normalized = normalizeRoute(data.route);
+      data.route = normalized.value;
+      routeIsUrl = normalized.isUrl;
+    }
+
+    let emailData;
+    try {
+      emailData = await super.create(ctx);
+    } catch (err) {
+      console.error(`[email] FAILED to store — domain "${data.domain || '(none)'}", code ${err?.code || err?.name || '(unknown)'}`);
+      throw err;
+    }
 
     // skipEmail forms: submission stored above, no notification email sent
     if (data.skipEmail) {
@@ -213,6 +260,15 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
     const emailColorsLight = config.light;
     const domainLabel = config.label;
     let mainMessage = '';
+
+    // Only a validated http(s) href becomes a link; anything else is shown as escaped text.
+    const referrerCellHtml = (linkColor) => {
+      if (!route) return '';
+      const safe = escapeHtml(route);
+      return routeIsUrl
+        ? `<span style="color:rgb(5,99,193)"><u><a href="${safe}" style="color: ${linkColor}; margin-top:0px;margin-bottom:0px" target="_blank">${safe}</a></u></span>`
+        : `<span>${safe}</span>`;
+    };
 
     // Blank/undefined -> '' so an unsent field renders as an empty cell, never "undefined"
     const cell = (value) =>
@@ -469,9 +525,7 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
                   <p style="margin:0in;"><span><b>Referrer page:</b></span></p>
                 </td>
                 <td style="padding:1.5pt">
-                  <p style="margin:0in;"><span style="color:rgb(5,99,193)"><u>
-                    <a href="${route}" style="color: white; margin-top:0px;margin-bottom:0px" target="_blank" data-saferedirecturl="https://www.google.com/url?q=${route}&amp;source=gmail&amp;ust=1726743921528000&amp;usg=AOvVaw21rcKaKVWd5eFzmb8o8PuT">${route}</a>
-                  </u></span></p>
+                  <p style="margin:0in;">${referrerCellHtml('white')}</p>
                 </td>
               </tr>
 
@@ -513,9 +567,7 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
                   <p style="margin:0in;"><span><b>Referrer page:</b></span></p>
                 </td>
                 <td style="padding:1.5pt">
-                  <p style="margin:0in;"><span style="color:rgb(5,99,193)"><u>
-                    <a href="${route}" style="color: ${emailTextOnDark}; margin-top:0px;margin-bottom:0px" target="_blank" data-saferedirecturl="https://www.google.com/url?q=${route}&amp;source=gmail&amp;ust=1726743921528000&amp;usg=AOvVaw21rcKaKVWd5eFzmb8o8PuT">${route}</a>
-                  </u></span></p>
+                  <p style="margin:0in;">${referrerCellHtml(emailTextOnDark)}</p>
                 </td>
               </tr>
 
