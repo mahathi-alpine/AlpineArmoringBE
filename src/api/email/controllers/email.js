@@ -91,6 +91,26 @@ const normalizeRoute = (value) => {
     : { value: '', isUrl: false };
 };
 
+// Reason: visitors from the Google app on Android arrive with a referrer like
+// "android-app://com.google.android.googlequicksearchbox/". Those leads were stored but
+// never reached Zoho CRM (the Strapi webhook sends trackingData along), and the exact
+// rule on Zoho's side is unknown, so no app-scheme value may be passed on. The Google
+// app is mapped to google.com so lead-source detection reports it as Google Organic.
+// Never throws.
+const normalizeReferrer = (value) => {
+  if (typeof value !== 'string') return { value: '', fromApp: false };
+  let url;
+  try {
+    url = new URL(value.trim());
+  } catch {
+    return { value: '', fromApp: false };
+  }
+  if (url.protocol === 'http:' || url.protocol === 'https:') return { value, fromApp: false };
+  const fromApp = url.protocol === 'android-app:' || url.protocol === 'ios-app:';
+  const isGoogleApp = fromApp && url.host.toLowerCase().includes('googlequicksearchbox');
+  return { value: isGoogleApp ? 'https://www.google.com/' : '', fromApp };
+};
+
 const escapeHtml = (text) =>
   String(text)
     .replace(/&/g, '&amp;')
@@ -166,6 +186,28 @@ module.exports = createCoreController('api::email.email', ({ strapi }) => ({
       const normalized = normalizeRoute(data.route);
       data.route = normalized.value;
       routeIsUrl = normalized.isUrl;
+    }
+
+    // Only referrer (and the fromApp flag) may change; every other trackingData key is
+    // stored as sent, so click IDs reach Zoho unchanged.
+    const { trackingData: rawTracking } = data;
+    const isPlainObject =
+      rawTracking !== null && typeof rawTracking === 'object' && !Array.isArray(rawTracking);
+    if (isPlainObject && Object.prototype.hasOwnProperty.call(rawTracking, 'referrer')) {
+      const originalReferrer = rawTracking.referrer;
+      const normalized = normalizeReferrer(originalReferrer);
+      if (normalized.value !== originalReferrer) {
+        rawTracking.referrer = normalized.value;
+        if (typeof originalReferrer === 'string' && originalReferrer.trim() !== '') {
+          // Query and fragment dropped so no click ID or other parameter reaches the logs
+          console.log('[email] referrer normalized', {
+            original: originalReferrer.split(/[?#]/)[0].slice(0, 200),
+            normalized: normalized.value || '(empty)',
+            fromApp: normalized.fromApp,
+          });
+        }
+      }
+      if (normalized.fromApp) rawTracking.fromApp = true;
     }
 
     let emailData;
